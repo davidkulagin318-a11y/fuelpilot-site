@@ -72,8 +72,8 @@ CSP_CALC = CSP.replace("default-src 'none'; ", "default-src 'none'; script-src '
 # Starting prices in the calculators: US averages from the EIA weekly
 # Gasoline and Diesel Fuel Update. Update both the price and the date.
 PRICES = {
-    'gas_price': '3.995', 'gas_date': 'week of Nov 9, 2026',
-    'diesel_price': '5.937', 'diesel_date': 'week of Nov 16, 2026',
+    'gas_price': '3.505', 'gas_date': 'week of Nov 30, 2026',
+    'diesel_price': '5.474', 'diesel_date': 'week of Nov 30, 2026',
 }
 
 POSTS = ['blog/best-gas-apps-for-road-trips', 'blog/fuelpilot-vs-mileiq-vs-everlance', 'blog/ifta-mileage-tracking-app',
