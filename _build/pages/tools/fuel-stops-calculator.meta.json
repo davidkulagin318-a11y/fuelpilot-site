@@ -1,0 +1,8 @@
+{
+ "title": "Fuel stop calculator: how many fuel stops will my trip need? | FuelPilot",
+ "description": "Find how many fuel stops a trip needs and the mile to make each one by, from your tank size, MPG, starting fuel and the reserve you want to keep.",
+ "kind": "calc",
+ "published": "2026-12-10",
+ "card": "How many fuel stops a trip needs, the mile to make each one by, gallons bought and fuel left on arrival.",
+ "script": "assets/tools/fuel-stops.js"
+}

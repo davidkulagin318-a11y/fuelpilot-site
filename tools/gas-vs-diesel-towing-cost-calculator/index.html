@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Gas vs diesel towing cost calculator: fuel per mile and break-even MPG | FuelPilot</title>
+  <meta name="description" content="Compare fuel cost per mile for a gas and a diesel truck when towing, the diesel MPG needed to tie, and the miles to pay back the diesel's higher price.">
+  <meta name="apple-itunes-app" content="app-id=6823442691">
+  <link rel="canonical" href="https://fuelpilotapp.com/tools/gas-vs-diesel-towing-cost-calculator/">
+  <meta name="theme-color" content="#0f0f10">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FuelPilot">
+  <meta property="og:title" content="Gas vs diesel towing cost calculator: fuel per mile and break-even MPG | FuelPilot">
+  <meta property="og:description" content="Compare fuel cost per mile for a gas and a diesel truck when towing, the diesel MPG needed to tie, and the miles to pay back the diesel's higher price.">
+  <meta property="og:image" content="https://fuelpilotapp.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/barlow-semi-condensed-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/barlow-semi-condensed-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/tools/gas-vs-diesel.js" defer></script>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "FuelPilot",
+     "item": "https://fuelpilotapp.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Free tools",
+     "item": "https://fuelpilotapp.com/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Gas vs diesel towing cost calculator",
+     "item": "https://fuelpilotapp.com/tools/gas-vs-diesel-towing-cost-calculator/"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Gas vs diesel towing cost calculator",
+   "description": "Compare fuel cost per mile for a gas and a diesel truck when towing, the diesel MPG needed to tie, and the miles to pay back the diesel's higher price.",
+   "url": "https://fuelpilotapp.com/tools/gas-vs-diesel-towing-cost-calculator/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Ghost Systems LLC",
+    "url": "https://fuelpilotapp.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://fuelpilotapp.com/assets/icon-512.png"
+    }
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://fuelpilotapp.com/tools/gas-vs-diesel-towing-cost-calculator/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is it cheaper to tow with gas or diesel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On fuel alone, the diesel is cheaper only when its towing MPG beats the gas truck's by a bigger percentage than diesel costs over gas. Work out fuel per mile for each: price per gallon ÷ towing MPG. The lower number wins, and it can change when prices do."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the break-even MPG for a diesel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It's the towing MPG the diesel needs to match the gas truck's fuel cost per mile: gas MPG × diesel price ÷ gas price. With gas at $3.50, diesel at $5.50 and a gas truck towing at 9 MPG, the diesel has to tow at about 14.1 MPG to tie."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many miles does it take to pay back a diesel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Divide the extra purchase price by what the diesel saves per mile. If it saves 12¢ a mile and cost $9,000 more, that's 75,000 miles. If the diesel doesn't cost less per mile at today's prices, fuel never pays it back, and the reasons to buy it are towing ability and resale."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I work out DEF cost per mile?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add up what you spent on diesel exhaust fluid over a stretch of driving and divide by the miles you drove in that stretch. Use your own receipts rather than a rule of thumb."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the calculator work when I'm not towing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The math is the same. Put in each truck's unloaded MPG and the miles you drive without the trailer. For the cost of one trip in one vehicle, use the trip fuel cost calculator."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="FuelPilot home">
+        <img src="/assets/icon-128.png" width="40" height="40" alt="">
+        FuelPilot
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <p class="crumbs"><a href="/tools/">Free tools</a></p>
+      <h1>Gas vs diesel towing cost calculator</h1>
+      <p class="summary">A diesel only costs less to fuel when its towing MPG beats the gas truck's by more than diesel costs over gas at the pump. Enter both trucks' towing MPG and both prices to see the fuel cost per mile for each, the difference over the miles you tow, the MPG the diesel needs just to tie, and how many miles it takes to pay back the diesel's higher price.</p>
+
+      <form class="calc" data-calc="gasdiesel" novalidate>
+        <p class="note">Example numbers are filled in so you can see how it works. They aren't any particular truck. Replace them with your own.</p>
+        <div class="calc-grid">
+          <label>Miles towed <span class="unit">per year, or for one trip</span><input name="miles" type="number" inputmode="decimal" min="0" step="any" value="5000" required></label>
+          <label>Gas truck towing MPG<input name="gasmpg" type="number" inputmode="decimal" min="0" step="any" value="9" required></label>
+          <label>Diesel truck towing MPG<input name="dieselmpg" type="number" inputmode="decimal" min="0" step="any" value="12" required></label>
+          <label>Gas price <span class="unit">$ per gallon</span><input name="gasprice" type="number" inputmode="decimal" min="0" step="any" value="3.505" required></label>
+          <label>Diesel price <span class="unit">$ per gallon</span><input name="dieselprice" type="number" inputmode="decimal" min="0" step="any" value="5.474" required></label>
+          <label>DEF cost <span class="unit">$ per mile, optional</span><input name="def" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="0"></label>
+          <label>Diesel truck costs this much more to buy <span class="unit">$, optional</span><input name="premium" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="0"></label>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <p class="calc-big"><span data-out="difference">—</span> <span class="calc-big-label" data-label>difference over the miles you tow</span></p>
+          <dl>
+            <div><dt>Gas truck, fuel per mile</dt><dd data-out="gas-mile">—</dd></div>
+            <div><dt>Diesel truck, per mile <span class="unit">fuel, plus DEF if entered</span></dt><dd data-out="diesel-mile">—</dd></div>
+            <div><dt>Gas truck, these miles</dt><dd data-out="gas-cost">—</dd></div>
+            <div><dt>Diesel truck, these miles</dt><dd data-out="diesel-cost">—</dd></div>
+            <div><dt>Break-even diesel MPG <span class="unit">to tie the gas truck on fuel</span></dt><dd data-out="tie-mpg">—</dd></div>
+            <div><dt>Miles to pay back the diesel's higher price</dt><dd data-out="payback">—</dd></div>
+          </dl>
+          <p class="note" data-out="verdict"></p>
+          <p class="calc-error" data-out="error" hidden></p>
+        </div>
+        <p class="note">Starting prices are US averages from the EIA: regular $3.505 (week of Nov 30, 2026), diesel $5.474 (week of Nov 30, 2026). Change them to what you'll pay. Nothing you enter leaves your browser.</p>
+        <noscript><p class="note">This calculator needs JavaScript. The math is below.</p></noscript>
+      </form>
+
+      <h2>How it's worked out</h2>
+      <ul>
+        <li><strong>Fuel per mile</strong> = price per gallon ÷ towing MPG</li>
+        <li><strong>Cost for your miles</strong> = (fuel per mile + DEF per mile) × miles towed</li>
+        <li><strong>Break-even diesel MPG</strong> = gas MPG × diesel price ÷ gas price</li>
+        <li><strong>Break-even with DEF</strong>, shown in the note under the results when you enter DEF = diesel price ÷ (gas fuel per mile − DEF per mile)</li>
+        <li><strong>Miles to pay back the premium</strong> = extra purchase price ÷ (gas cost per mile − diesel cost per mile)</li>
+      </ul>
+      <p>Example: say gas is $3.50, diesel is $5.50, the gas truck tows at 9 MPG and the diesel at 12. Gas works out to about 38.9¢ a mile and diesel to about 45.8¢. Over 5,000 towing miles that's about $1,944 for gas and $2,292 for diesel, so the gas truck costs about $347 less to fuel. The diesel would have to tow at about 14.1 MPG to tie.</p>
+      <p>Now bring the prices closer: gas $4.00, diesel $4.20, 8 MPG against 12, and 3¢ a mile for DEF. Gas is 50¢ a mile and the diesel is 38¢ with DEF. The diesel saves 12¢ a mile, so if it cost $9,000 more to buy, fuel pays that back after 75,000 towing miles.</p>
+
+      <h2>The break-even MPG is the number to watch</h2>
+      <p>Divide the diesel price by the gas price. That's how much better the diesel's towing MPG has to be. If diesel costs 25% more than gas, the diesel has to get 25% more miles per gallon with the same trailer just to tie. Anything past that is the saving.</p>
+      <p>Both prices move every week, and not together. A diesel that wins on fuel one season can lose the next without either truck changing. Run it again when the gap at the pump changes.</p>
+
+      <h2>Getting honest numbers</h2>
+      <ul>
+        <li><strong>Compare the same job.</strong> Both MPG figures should be for the same trailer at the same speed. Sticker and dash numbers are no use here.</li>
+        <li><strong>Use fill-ups.</strong> Fill the tank, tow, fill again, and divide the miles by the gallons it took. Do it over two or three tanks. The <a href="/blog/how-to-plan-fuel-stops-when-towing/">towing fuel guide</a> walks through it.</li>
+        <li><strong>If you only own one of the trucks,</strong> ask someone who tows a trailer like yours with the other one, then run the calculator with a low guess and a high guess. If the answer flips between the two, fuel won't settle it for you.</li>
+        <li><strong>DEF per mile.</strong> If the diesel uses diesel exhaust fluid, divide what you spent on it by the miles you drove on it. Leave the box blank if you don't know yet.</li>
+        <li><strong>The payback only counts towing miles.</strong> The truck also drives empty. Run the calculator a second time with each truck's unloaded MPG and your empty miles, and add the two results.</li>
+      </ul>
+
+      <h2>Fuel is only part of the choice</h2>
+      <p>This calculator answers one question: which truck costs less to fuel for the towing you do. It can't price the rest, and for a lot of people the rest is why they buy the diesel.</p>
+      <ul>
+        <li><strong>Torque.</strong> A diesel makes its pulling power low in the rev range. With a heavy trailer on a long grade, that's the difference between holding a gear and hunting for one.</li>
+        <li><strong>Engine braking.</strong> A diesel with an exhaust brake holds your speed down a grade without leaning on the service brakes. With a heavy trailer behind you, that matters more than a few cents a mile.</li>
+        <li><strong>Resale.</strong> Look at what used gas and diesel trucks of the same year and trim sell for near you. If the diesel is worth more when you sell, take that off the premium before you enter it.</li>
+        <li><strong>Upkeep.</strong> Ask a shop what routine service costs on each engine, and what the diesel's fuel filters and emissions parts cost to look after. Add the difference to the premium, or to the per-mile box.</li>
+        <li><strong>How heavy and how often.</strong> A light trailer a few weekends a year and a heavy fifth wheel every week are different decisions, even at the same fuel prices.</li>
+      </ul>
+      <p>If the trailer is near the top of what the gas truck is rated to pull, the fuel math comes second. Check each truck's tow rating in the owner's manual and its payload on the door-jamb sticker first.</p>
+
+      <h2>Let FuelPilot plan the stops</h2>
+      <p>Whichever truck you tow with, where you fill up changes the bill. FuelPilot is a navigation app that plans your fuel stops. It learns your real MPG from your fill-ups, and with FuelPilot Pro, towing mode adjusts your range for the trailer and Fuel Autopilot picks the cheapest station it finds on or near your route that you can reach, for every stop on the trip.</p>
+      <p>Prices in the app come from a data provider and can be out of date or wrong, so the price on the pump is the one you pay. Navigation is free. Pro is $7.99 a month or $49.99 a year with a 7-day free trial. <a href="/towing/">More about towing with FuelPilot</a>.</p>
+      <p class="cta-row"><a class="store-link" href="https://apps.apple.com/app/id6823442691" rel="noopener noreferrer">Download on the App Store</a> <a class="store-link" href="https://play.google.com/store/apps/details?id=com.ghostsystems.fuelpilot" rel="noopener noreferrer">Get it on Google Play</a></p>
+
+      <h2>Questions</h2>
+      <!-- faq -->
+      <h3>Is it cheaper to tow with gas or diesel?</h3>
+      <p>On fuel alone, the diesel is cheaper only when its towing MPG beats the gas truck's by a bigger percentage than diesel costs over gas. Work out fuel per mile for each: price per gallon ÷ towing MPG. The lower number wins, and it can change when prices do.</p>
+
+      <h3>What is the break-even MPG for a diesel?</h3>
+      <p>It's the towing MPG the diesel needs to match the gas truck's fuel cost per mile: gas MPG × diesel price ÷ gas price. With gas at $3.50, diesel at $5.50 and a gas truck towing at 9 MPG, the diesel has to tow at about 14.1 MPG to tie.</p>
+
+      <h3>How many miles does it take to pay back a diesel?</h3>
+      <p>Divide the extra purchase price by what the diesel saves per mile. If it saves 12¢ a mile and cost $9,000 more, that's 75,000 miles. If the diesel doesn't cost less per mile at today's prices, fuel never pays it back, and the reasons to buy it are towing ability and resale.</p>
+
+      <h3>How do I work out DEF cost per mile?</h3>
+      <p>Add up what you spent on diesel exhaust fluid over a stretch of driving and divide by the miles you drove in that stretch. Use your own receipts rather than a rule of thumb.</p>
+
+      <h3>Does the calculator work when I'm not towing?</h3>
+      <p>Yes. The math is the same. Put in each truck's unloaded MPG and the miles you drive without the trailer. For the cost of one trip in one vehicle, use the <a href="/tools/trip-fuel-cost-calculator/">trip fuel cost calculator</a>.</p>
+      <!-- /faq -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/towing/">Towing and RVs</a>
+        <a href="/big-rig/">Truckers</a>
+        <a href="/mileage-log/">Mileage log</a>
+        <a href="/tools/">Free calculators</a>
+        <a href="/blog/">Blog</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms of use</a>
+        <a href="/delete-account/">Delete your account</a>
+      </nav>
+      <p>FuelPilot is a planning tool. Routes, clearances, stations and prices can be wrong or out of date. Always follow road signs and use your own judgment. See the <a href="/terms/">terms of use</a>.</p>
+      <p>Questions? <a href="mailto:support@fuelpilotapp.com">support@fuelpilotapp.com</a></p>
+      <p>&copy; 2026 Ghost Systems LLC</p>
+    </div>
+  </footer>
+</body>
+</html>

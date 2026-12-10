@@ -1,0 +1,114 @@
+<p class="crumbs"><a href="/tools/">Free tools</a></p>
+<h1>RV fuel cost calculator</h1>
+<p class="summary">Enter your trip miles, your RV's real MPG and the fuel price to see what the drive will cost, how many gallons it takes and how many fuel stops to plan with a reserve left in the tank. It works for a Class A, B or C motorhome or a truck pulling a trailer, gas or diesel. Add generator hours, people and nights to get the cost per person per night.</p>
+
+<form class="calc" data-calc="rvfuel" novalidate>
+  <p class="note">Example numbers are filled in so you can see how it works. They aren't any particular RV. Replace them with your own.</p>
+  <fieldset>
+    <legend>The drive</legend>
+    <div class="calc-grid">
+      <label>Distance <span class="unit">miles, one way</span><input name="miles" type="number" inputmode="decimal" min="0" step="any" value="600" required></label>
+      <label>Your MPG <span class="unit">loaded, or towing</span><input name="mpg" type="number" inputmode="decimal" min="0" step="any" value="8" required></label>
+      <label>Fuel
+        <select name="fuel">
+          <option value="regular" data-price="{gas_price}">Regular gas</option>
+          <option value="diesel" data-price="{diesel_price}">Diesel</option>
+        </select>
+      </label>
+      <label>Price <span class="unit">$ per gallon</span><input name="price" type="number" inputmode="decimal" min="0" step="any" value="{gas_price}" required></label>
+      <label class="check"><input name="round" type="checkbox"> Round trip</label>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Tank and fuel stops</legend>
+    <div class="calc-grid">
+      <label>Fuel tank size <span class="unit">gallons</span><input name="tank" type="number" inputmode="decimal" min="0" step="any" value="55"></label>
+      <label>Reserve to keep <span class="unit">% of tank</span><input name="reserve" type="number" inputmode="decimal" min="0" max="90" step="any" value="25"></label>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Generator and splitting the cost (optional)</legend>
+    <div class="calc-grid">
+      <label>Generator hours <span class="unit">for the whole trip</span><input name="genhours" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="0"></label>
+      <label>Generator fuel use <span class="unit">gallons per hour</span><input name="gengph" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="0"></label>
+      <label>Generator fuel price <span class="unit">$ per gallon; blank uses the price above</span><input name="genprice" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="same"></label>
+      <label>People splitting the cost<input name="people" type="number" inputmode="numeric" min="1" step="1" value="1"></label>
+      <label>Nights away<input name="nights" type="number" inputmode="numeric" min="0" step="1" value="" placeholder="0"></label>
+    </div>
+  </fieldset>
+  <div class="calc-out" aria-live="polite">
+    <p class="calc-big"><span data-out="cost">—</span> <span class="calc-big-label" data-label>for fuel</span></p>
+    <dl>
+      <div><dt>Miles driven</dt><dd data-out="total-miles">—</dd></div>
+      <div><dt>Gallons for the drive</dt><dd data-out="gallons">—</dd></div>
+      <div><dt>Driving fuel cost</dt><dd data-out="drive-cost">—</dd></div>
+      <div><dt>Cost per mile</dt><dd data-out="per-mile">—</dd></div>
+      <div><dt>Miles between fuel stops <span class="unit">with your reserve left</span></dt><dd data-out="between">—</dd></div>
+      <div><dt>Fuel stops needed <span class="unit">starting with a full tank</span></dt><dd data-out="stops">—</dd></div>
+      <div><dt>Generator fuel</dt><dd data-out="gen-cost">—</dd></div>
+      <div><dt>Each person pays</dt><dd data-out="per-person">—</dd></div>
+      <div><dt>Per person, per night</dt><dd data-out="per-night">—</dd></div>
+    </dl>
+    <p class="calc-error" data-out="error" hidden></p>
+  </div>
+  <p class="note">Starting prices are US averages from the EIA: regular ${gas_price} ({gas_date}), diesel ${diesel_price} ({diesel_date}). Change them to what you'll pay. Nothing you enter leaves your browser.</p>
+  <noscript><p class="note">This calculator needs JavaScript. The math is below.</p></noscript>
+</form>
+
+<h2>How it's worked out</h2>
+<ul>
+  <li><strong>Miles driven</strong> = one-way miles, doubled for a round trip</li>
+  <li><strong>Gallons</strong> = miles driven ÷ MPG</li>
+  <li><strong>Driving fuel cost</strong> = gallons × price per gallon</li>
+  <li><strong>Miles between stops</strong> = tank size × MPG × (1 − reserve ÷ 100)</li>
+  <li><strong>Fuel stops</strong> = miles driven ÷ miles between stops, rounded up, minus one because you leave full</li>
+  <li><strong>Generator fuel</strong> = hours × gallons per hour × its fuel price</li>
+  <li><strong>Per person, per night</strong> = all fuel ÷ people ÷ nights</li>
+</ul>
+<p>Example: 600 miles each way at 8 MPG is 1,200 miles and 150 gallons. At $3.50 a gallon that's $525, or about 44¢ a mile. A 55-gallon tank at 8 MPG is 440 miles on a full tank. Keep a quarter in reserve and you have 330 miles between stops, so plan on 3 stops.</p>
+<p>Run the generator 20 hours at 0.6 gallons an hour and that's 12 more gallons, $42. The total is $567. Split between 4 people over 5 nights, it's $141.75 each, or $28.35 a person per night.</p>
+
+<h2>Find your RV's real MPG</h2>
+<p>This page doesn't list an MPG for each class of RV. The real number depends on the chassis, the weight you carry, what you tow and how fast you drive, and a figure from a chart can be far enough off to wreck the budget. Two fill-ups give you your own:</p>
+<ol>
+  <li>Fill the tank until the pump clicks off. Write down the odometer or reset a trip meter.</li>
+  <li>Drive the way you will on the trip: loaded, at highway speed, towing what you'll tow.</li>
+  <li>Fill up again the same way. Divide the miles you drove by the gallons that went in.</li>
+</ol>
+<p>One tank can mislead. A headwind, a mountain pass or a pump that clicks off early will skew it, so repeat it over two or three tanks and use the average. If the generator feeds from the same tank, run the test on a stretch when it's off, or its fuel ends up in your MPG.</p>
+<p>Haven't taken the first trip yet? Ask people who own the same rig what they measure, then run the calculator with the lowest and the highest answer. Budget for the lowest.</p>
+
+<h2>Getting a closer number</h2>
+<ul>
+  <li><strong>Speed.</strong> An RV pushes a lot of air, and drag climbs fast with speed. Slowing down is the easiest way to stretch a tank.</li>
+  <li><strong>Weight.</strong> Full water tanks, a car on a tow bar and a loaded garage all count. Measure your MPG the way you'll travel.</li>
+  <li><strong>Generator.</strong> Look up gallons per hour in the generator's manual. It burns more the harder it works, so use the higher figure if the air conditioning will be on. If the generator feeds from the engine's tank, those gallons also come out of your driving range, and you'll reach each stop a little sooner than the calculator says.</li>
+  <li><strong>A portable generator on a different fuel.</strong> Towing with a diesel truck and running a gas generator? Put the gas price in the generator fuel price box.</li>
+  <li><strong>Reserve.</strong> A quarter tank is a common rule. Keep more where stations are far apart.</li>
+  <li><strong>The stop count is a minimum.</strong> It assumes you leave full, fill up at every stop and find a station right where you need one. For stop-by points from a partly full tank, use the <a href="/tools/fuel-stops-calculator/">fuel stop calculator</a>.</li>
+</ul>
+<p>Not every station fits an RV. The guide to <a href="/blog/how-to-plan-fuel-stops-when-towing/">planning fuel stops when towing</a> covers how to pick stations you can get in and out of.</p>
+
+<h2>Let FuelPilot plan the stops</h2>
+<p>This calculator gives you a budget and a stop count. It doesn't know where the stations are or what they charge. FuelPilot is a navigation app that does that part: with FuelPilot Pro, Fuel Autopilot plans every fuel stop for the trip from your tank size, your reserve and your real MPG, picks the cheapest station it finds on or near your route that you can reach, and re-checks as you drive. Towing mode adjusts your range for a trailer.</p>
+<p>For motorhomes, FuelPilot Big Rig plans routes for your RV's height, weight and length, and sends gas RVs to stations with confirmed RV lanes where it knows of them. Big Rig is on iPhone now and comes to Android in the next update.</p>
+<p>Prices in the app come from a data provider and can be out of date or wrong, so the price on the pump is the one you pay. Navigation is free. Pro is $7.99 a month or $49.99 a year, and Big Rig is $19.99 a month or $199.99 a year. Both start with a 7-day free trial. <a href="/towing/">More about towing and RVs with FuelPilot</a>.</p>
+<p class="cta-row"><a class="store-link" href="https://apps.apple.com/app/id6823442691" rel="noopener noreferrer">Download on the App Store</a> <a class="store-link" href="https://play.google.com/store/apps/details?id=com.ghostsystems.fuelpilot" rel="noopener noreferrer">Get it on Google Play</a></p>
+
+<h2>Questions</h2>
+<!-- faq -->
+<h3>How much does it cost to fuel an RV for a trip?</h3>
+<p>Divide the miles by your RV's MPG to get gallons, then multiply by the price per gallon. A 600-mile drive at 8 MPG is 75 gallons, which is $262.50 at $3.50 a gallon. Use the MPG you measure, not a figure for the class of RV.</p>
+
+<h3>How do I find my RV's real MPG?</h3>
+<p>Fill the tank, note the odometer, drive the way you normally travel, then fill up again. Divide the miles you drove by the gallons the second fill took. Repeat over two or three tanks and use the average.</p>
+
+<h3>How many fuel stops will my RV trip need?</h3>
+<p>Multiply tank size by MPG, take off your reserve, and divide the trip miles by the result. Round up and subtract one if you leave with a full tank. A 55-gallon tank at 8 MPG with a quarter kept in reserve covers 330 miles, so a 1,200-mile trip needs 3 stops.</p>
+
+<h3>How do I add generator fuel to the trip cost?</h3>
+<p>Multiply the hours you expect to run it by its gallons per hour from the manual, then by the fuel price. Twenty hours at 0.6 gallons an hour is 12 gallons. If the generator feeds from the engine's tank, that fuel also comes out of your range.</p>
+
+<h3>Does it work for a truck pulling a travel trailer or fifth wheel?</h3>
+<p>Yes. Enter the truck's tank size and the MPG you get with the trailer on. To see how much range the trailer costs you, use the <a href="/tools/towing-range-calculator/">towing range calculator</a>. To compare a gas and a diesel tow vehicle, use the <a href="/tools/gas-vs-diesel-towing-cost-calculator/">gas vs diesel towing cost calculator</a>.</p>
+<!-- /faq -->

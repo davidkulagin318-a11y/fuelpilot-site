@@ -1,0 +1,8 @@
+{
+ "title": "Gas vs diesel towing cost calculator: fuel per mile and break-even MPG | FuelPilot",
+ "description": "Compare fuel cost per mile for a gas and a diesel truck when towing, the diesel MPG needed to tie, and the miles to pay back the diesel's higher price.",
+ "kind": "calc",
+ "published": "2026-12-10",
+ "card": "Fuel per mile for a gas and a diesel truck, the MPG the diesel needs to tie, and the miles to pay back its higher price.",
+ "script": "assets/tools/gas-vs-diesel.js"
+}

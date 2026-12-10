@@ -83,6 +83,36 @@ PUBLISHED = '2026-11-25'
 MODIFIED = {'blog/how-to-plan-fuel-stops-when-towing': '2026-11-27', 'blog/trucker-path-alternatives': '2026-11-27',
             'blog/ifta-mileage-tracking-app': '2026-11-27'}
 
+# Pages added without touching this file: put the body at _build/pages/<slug>.html
+# and a sidecar next to it, _build/pages/<slug>.meta.json:
+#   {"title": "...", "description": "...", "kind": "post" | "calc" | "page",
+#    "published": "2026-12-10", "modified": "2026-12-12" (optional),
+#    "card": "one line for the blog or tools index" (optional),
+#    "script": "assets/tools/name.js" (calc pages with their own script; optional)}
+# post = blog article, calc = free tool under /tools/, page = a plain page.
+PUBLISHED_ON = {}
+SCRIPTS = {}
+CARDS = {}
+EXTRA_PAGES = set()
+for _meta in sorted(PAGES.glob('**/*.meta.json')):
+    _slug = str(_meta.relative_to(PAGES))[:-len('.meta.json')]
+    _m = json.loads(_meta.read_text())
+    SITE[_slug] = (f'{_slug}/index.html', _m['title'], _m['description'], None)
+    PUBLISHED_ON[_slug] = _m['published']
+    if _m.get('modified'):
+        MODIFIED[_slug] = _m['modified']
+    CARDS[_slug] = _m.get('card') or _m['description']
+    if _m['kind'] == 'post':
+        POSTS.append(_slug)
+    elif _m['kind'] == 'calc':
+        CALC_PAGES.add(_slug)
+        if _m.get('script'):
+            SCRIPTS[_slug] = '/' + _m['script'].lstrip('/')
+    else:
+        EXTRA_PAGES.add(_slug)
+# Newest posts first on the blog index and in the structured data.
+POSTS.sort(key=lambda p: PUBLISHED_ON.get(p, PUBLISHED), reverse=True)
+
 CHECK = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
          'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>')
 
@@ -249,7 +279,7 @@ def jsonld(slug: str, body: str, title: str, url: str) -> str:
     if slug == 'home':
         graph += [ORG, APP, {'@type': 'WebSite', '@id': 'https://fuelpilotapp.com/#site', 'name': 'FuelPilot',
                              'url': 'https://fuelpilotapp.com/', 'publisher': {'@id': 'https://fuelpilotapp.com/#org'}}]
-    elif slug in ('towing', 'big-rig', 'mileage-log'):
+    elif slug in ('towing', 'big-rig', 'mileage-log') or slug in EXTRA_PAGES:
         graph.append({'@type': 'WebPage', 'name': title, 'url': url, 'about': {'@id': 'https://fuelpilotapp.com/#app'},
                       'breadcrumb': {'@type': 'BreadcrumbList', 'itemListElement': [
                           {'@type': 'ListItem', 'position': 1, 'name': 'FuelPilot', 'item': 'https://fuelpilotapp.com/'},
@@ -267,7 +297,8 @@ def jsonld(slug: str, body: str, title: str, url: str) -> str:
         if slug in POSTS:
             graph.append({'@type': 'BlogPosting', 'headline': h1, 'description': SITE[slug][2], 'url': url,
                           'mainEntityOfPage': url, 'image': 'https://fuelpilotapp.com/assets/og.png',
-                          'datePublished': PUBLISHED, 'dateModified': MODIFIED.get(slug, PUBLISHED), 'inLanguage': 'en',
+                          'datePublished': PUBLISHED_ON.get(slug, PUBLISHED),
+                          'dateModified': MODIFIED.get(slug, PUBLISHED_ON.get(slug, PUBLISHED)), 'inLanguage': 'en',
                           'author': {'@type': 'Person', 'name': 'David Kulagin', 'jobTitle': 'Founder, Ghost Systems LLC'},
                           'publisher': publisher, 'about': {'@id': 'https://fuelpilotapp.com/#app'}})
         elif slug in CALC_PAGES:
@@ -278,12 +309,12 @@ def jsonld(slug: str, body: str, title: str, url: str) -> str:
         elif slug == 'blog':
             graph.append({'@type': 'Blog', 'name': 'FuelPilot blog', 'url': url, 'publisher': publisher,
                           'blogPost': [{'@type': 'BlogPosting', 'headline': text(re.search(r'<h1>(.*?)</h1>', (PAGES / f'{p}.html').read_text()).group(1)),
-                                        'url': f'https://fuelpilotapp.com/{p}/', 'datePublished': PUBLISHED} for p in POSTS]})
+                                        'url': f'https://fuelpilotapp.com/{p}/', 'datePublished': PUBLISHED_ON.get(p, PUBLISHED)} for p in POSTS]})
         else:
             graph.append({'@type': 'CollectionPage', 'name': h1, 'url': url, 'hasPart': [
                 {'@type': 'WebApplication', 'name': text(re.search(r'<h1>(.*?)</h1>', (PAGES / f'{p}.html').read_text()).group(1)),
                  'url': f'https://fuelpilotapp.com/{p}/'} for p in sorted(CALC_PAGES)]})
-    pairs = faq_pairs(body) if slug in ('home', 'support', 'towing', 'big-rig', 'mileage-log') or slug in POSTS or slug in CALC_PAGES else []
+    pairs = faq_pairs(body) if slug in ('home', 'support', 'towing', 'big-rig', 'mileage-log') or slug in POSTS or slug in CALC_PAGES or slug in EXTRA_PAGES else []
     if pairs:
         graph.append({'@type': 'FAQPage', 'url': url, 'mainEntity': [
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in pairs]})
@@ -318,6 +349,29 @@ def llms_full() -> str:
     return '\n'.join(out).replace('\n\n\n', '\n\n') + '\n'
 
 
+def cards(slugs) -> str:
+    """Index cards for pages added by sidecar."""
+    out = []
+    for p in slugs:
+        h1 = text(re.search(r'<h1>(.*?)</h1>', (PAGES / f'{p}.html').read_text(), re.S).group(1))
+        out.append(f'  <li><a href="/{p}/"><strong>{html.escape(h1)}</strong><span>{html.escape(CARDS[p])}</span></a></li>\n')
+    return ''.join(out)
+
+
+def sitemap() -> None:
+    """Adds sidecar pages to sitemap.xml and keeps their lastmod current."""
+    path = ROOT / 'sitemap.xml'
+    xml = path.read_text()
+    for slug in sorted(PUBLISHED_ON):
+        loc = f'https://fuelpilotapp.com/{slug}/'
+        entry = f'  <url><loc>{loc}</loc><lastmod>{MODIFIED.get(slug, PUBLISHED_ON[slug])}</lastmod></url>\n'
+        if loc in xml:
+            xml = re.sub(r'  <url><loc>' + re.escape(loc) + r'</loc><lastmod>[^<]*</lastmod></url>\n', entry, xml)
+        else:
+            xml = xml.replace('</urlset>', entry + '</urlset>')
+    path.write_text(xml)
+
+
 def fill(body: str) -> str:
     body = body.replace('{check}', CHECK)
     for k, v in PRICES.items():
@@ -328,6 +382,10 @@ def fill(body: str) -> str:
 def main() -> None:
     for slug, (out, title, description, current) in SITE.items():
         body = fill((PAGES / f'{slug}.html').read_text())
+        if slug == 'blog':
+            body = body.replace('<ul class="cards">\n', '<ul class="cards">\n' + cards([p for p in POSTS if p in PUBLISHED_ON]), 1)
+        if slug == 'tools':
+            body = body.replace('<ul class="cards">\n', '<ul class="cards">\n' + cards(sorted(p for p in CALC_PAGES if p in PUBLISHED_ON)), 1)
         assert '{' not in re.sub(r'<script.*?</script>', '', body, flags=re.S).replace('{check}', ''), slug
         home = slug == 'home'
         url_path = '/' if home else f'/{slug}/'
@@ -335,7 +393,7 @@ def main() -> None:
         head = HEAD.format(
             csp=CSP_CALC if slug in CALC_PAGES else CSP,
             ogtype='article' if slug in POSTS else 'website',
-            script='  <script src="/assets/calc.js" defer></script>\n' if slug in CALC_PAGES else '',
+            script=f'  <script src="{SCRIPTS.get(slug, "/assets/calc.js")}" defer></script>\n' if slug in CALC_PAGES else '',
             title=title,
             description=description,
             canonical=canonical,
@@ -353,6 +411,8 @@ def main() -> None:
         print('wrote', out)
     (ROOT / 'llms-full.txt').write_text(llms_full())
     print('wrote llms-full.txt')
+    sitemap()
+    print('wrote sitemap.xml')
 
 
 if __name__ == '__main__':

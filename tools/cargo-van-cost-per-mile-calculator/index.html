@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Cargo van and Sprinter cost per mile calculator for expediters | FuelPilot</title>
+  <meta name="description" content="Work out your cargo van or Sprinter cost per mile and the rate you need per loaded mile: fuel, deadhead, maintenance, payment, insurance, tolls and your pay.">
+  <meta name="apple-itunes-app" content="app-id=6823442691">
+  <link rel="canonical" href="https://fuelpilotapp.com/tools/cargo-van-cost-per-mile-calculator/">
+  <meta name="theme-color" content="#0f0f10">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FuelPilot">
+  <meta property="og:title" content="Cargo van and Sprinter cost per mile calculator for expediters | FuelPilot">
+  <meta property="og:description" content="Work out your cargo van or Sprinter cost per mile and the rate you need per loaded mile: fuel, deadhead, maintenance, payment, insurance, tolls and your pay.">
+  <meta property="og:image" content="https://fuelpilotapp.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/barlow-semi-condensed-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/barlow-semi-condensed-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/tools/cargo-van.js" defer></script>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "FuelPilot",
+     "item": "https://fuelpilotapp.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Free tools",
+     "item": "https://fuelpilotapp.com/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cargo van and Sprinter cost per mile calculator",
+     "item": "https://fuelpilotapp.com/tools/cargo-van-cost-per-mile-calculator/"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Cargo van and Sprinter cost per mile calculator",
+   "description": "Work out your cargo van or Sprinter cost per mile and the rate you need per loaded mile: fuel, deadhead, maintenance, payment, insurance, tolls and your pay.",
+   "url": "https://fuelpilotapp.com/tools/cargo-van-cost-per-mile-calculator/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Ghost Systems LLC",
+    "url": "https://fuelpilotapp.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://fuelpilotapp.com/assets/icon-512.png"
+    }
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://fuelpilotapp.com/tools/cargo-van-cost-per-mile-calculator/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What should a cargo van charge per mile?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At least your own break-even rate per loaded mile, with your pay included. That number is different for every van: it depends on your payment, insurance, MPG, how many miles you run and how many of them are empty. A rate that works for someone with a paid-off van can lose money for you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do deadhead miles to the pickup count?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You burn fuel and wear out the van on every mile, paid or not. Add the miles to the pickup to the loaded miles, multiply by your cost per mile for all miles, and compare that with what the load pays."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I include my own pay in my cost per mile?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Without it, break-even means the van's bills are covered and you worked for nothing. Enter what you need to take home each week and the rate shown covers that too. Clear the box to see the van's costs alone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a gas or a diesel van cheaper per mile?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Run the calculator twice, once with each van's MPG and fuel price. The fuel menu switches the starting price between the US average for diesel and for regular gas. The gas vs diesel calculator shows the MPG a diesel needs to tie a gas engine on fuel, and it works for vans if you enter each van's loaded MPG."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work for a box truck, or a pickup and trailer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The math is the same for any vehicle that's paid by the loaded mile. If you pull a trailer with its own payment, the hot shot cost per mile calculator has a box for it."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="FuelPilot home">
+        <img src="/assets/icon-128.png" width="40" height="40" alt="">
+        FuelPilot
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <p class="crumbs"><a href="/tools/">Free tools</a></p>
+      <h1>Cargo van and Sprinter cost per mile calculator</h1>
+      <p class="summary">For expediters and cargo van owner-operators. Enter your weekly miles, deadhead, MPG, fuel price, tolls, van payment, insurance, subscriptions and what you need to take home. You'll get what every mile costs you and the rate per loaded mile a load has to pay before it's worth taking.</p>
+
+      <form class="calc" data-calc="cargovan" novalidate>
+        <p class="note">Example numbers are filled in so you can see how it works. They aren't averages for any van. Replace them with your own.</p>
+        <fieldset>
+          <legend>Miles and fuel</legend>
+          <div class="calc-grid">
+            <label>Miles per week <span class="unit">loaded and deadhead</span><input name="weekly" type="number" inputmode="decimal" min="0" step="any" value="2000" required></label>
+            <label>Deadhead <span class="unit">% of all miles driven empty</span><input name="deadhead" type="number" inputmode="decimal" min="0" max="95" step="any" value="30"></label>
+            <label>Your MPG<input name="mpg" type="number" inputmode="decimal" min="0" step="any" value="16" required></label>
+            <label>Fuel
+              <select name="fuel">
+                <option value="diesel" data-price="5.474">Diesel</option>
+                <option value="regular" data-price="3.505">Regular gas</option>
+              </select>
+            </label>
+            <label>Fuel price <span class="unit">$ per gallon</span><input name="price" type="number" inputmode="decimal" min="0" step="any" value="5.474" required></label>
+            <label>Maintenance and tires <span class="unit">$ per mile</span><input name="maint" type="number" inputmode="decimal" min="0" step="any" value="0.10"></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Each week</legend>
+          <div class="calc-grid">
+            <label>Tolls and parking <span class="unit">$ per week</span><input name="tolls" type="number" inputmode="decimal" min="0" step="any" value="40"></label>
+            <label>Your own pay <span class="unit">$ per week you need to take home</span><input name="pay" type="number" inputmode="decimal" min="0" step="any" value="900"></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Each month</legend>
+          <div class="calc-grid">
+            <label>Van payment<input name="payment" type="number" inputmode="decimal" min="0" step="any" value="750"></label>
+            <label>Insurance<input name="insurance" type="number" inputmode="decimal" min="0" step="any" value="450"></label>
+            <label>Phone and load board subscriptions<input name="subs" type="number" inputmode="decimal" min="0" step="any" value="180"></label>
+            <label>Everything else <span class="unit">registration, bookkeeping, washes</span><input name="other" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="0"></label>
+          </div>
+        </fieldset>
+        <div class="calc-out" aria-live="polite">
+          <p class="calc-big"><span data-out="per-loaded">—</span> <span class="calc-big-label" data-label>per loaded mile to cover costs and your pay</span></p>
+          <dl>
+            <div><dt>Cost per mile, all miles <span class="unit">with your pay, if entered</span></dt><dd data-out="total-mile">—</dd></div>
+            <div><dt>Fuel per mile</dt><dd data-out="fuel-mile">—</dd></div>
+            <div><dt>Running cost per mile <span class="unit">fuel, maintenance, tires, tolls</span></dt><dd data-out="run-mile">—</dd></div>
+            <div><dt>Fixed cost per mile <span class="unit">the monthly bills</span></dt><dd data-out="fixed-mile">—</dd></div>
+            <div><dt>Your pay per mile</dt><dd data-out="pay-mile">—</dd></div>
+            <div><dt>Loaded miles per week</dt><dd data-out="loaded-week">—</dd></div>
+            <div><dt>What a week has to gross</dt><dd data-out="week-total">—</dd></div>
+            <div><dt>Miles per month</dt><dd data-out="month-miles">—</dd></div>
+            <div><dt>Fuel per month</dt><dd data-out="month-fuel">—</dd></div>
+            <div><dt>Total per month <span class="unit">costs and your pay</span></dt><dd data-out="month-total">—</dd></div>
+          </dl>
+          <p class="calc-error" data-out="error" hidden></p>
+        </div>
+        <p class="note">The fuel price starts at the US average from the EIA: diesel $5.474 (week of Nov 30, 2026), regular $3.505 (week of Nov 30, 2026). Change it to what you pay. A month is counted as 52 ÷ 12 weeks. Nothing you enter leaves your browser.</p>
+        <noscript><p class="note">This calculator needs JavaScript. The math is below.</p></noscript>
+      </form>
+
+      <h2>How it's worked out</h2>
+      <ul>
+        <li><strong>Fuel per mile</strong> = fuel price ÷ MPG</li>
+        <li><strong>Running cost per mile</strong> = fuel + maintenance and tires + weekly tolls ÷ weekly miles</li>
+        <li><strong>Fixed cost per mile</strong> = monthly bills ÷ (weekly miles × 52 ÷ 12)</li>
+        <li><strong>Your pay per mile</strong> = weekly pay ÷ weekly miles</li>
+        <li><strong>Cost per mile, all miles</strong> = running + fixed + your pay</li>
+        <li><strong>Rate needed per loaded mile</strong> = cost per mile ÷ (1 − deadhead ÷ 100)</li>
+      </ul>
+      <p>Example: a van runs 2,000 miles a week at 16 MPG with diesel at $5.50. Fuel is about 34¢ a mile. Add 10¢ for maintenance and tires and $40 a week in tolls, which is 2¢ a mile, and running costs come to about 46¢.</p>
+      <p>Monthly bills of $1,380 over about 8,667 miles add about 16¢. Paying yourself $900 a week adds 45¢. That's about $1.07 for every mile the van turns. With 30% deadhead only 1,400 of the 2,000 miles are paid, so each loaded mile has to bring in about $1.53, and the week has to gross about $2,146.</p>
+
+      <h2>Check a load before you take it</h2>
+      <p>A load offer quotes the loaded miles. Your van also drives to the pickup. Add those miles on, multiply by your cost per mile for all miles, and compare the answer with what the load pays.</p>
+      <p>With the example above, a 400-mile load with 80 miles to the pickup is 480 miles of cost, about $515. If it pays $560, it covers your costs and your pay with about $45 left. If it pays $480, you're paying to haul it.</p>
+      <p>The deadhead percentage in the calculator does the same job over a whole week. Use your real split from the last month or two, not the split you'd like to have.</p>
+
+      <h2>What's not in the number</h2>
+      <ul>
+        <li><strong>Taxes.</strong> Income and self-employment tax depend on your situation. Your own pay in the calculator is before those.</li>
+        <li><strong>A carrier's cut.</strong> If you're leased on and the carrier keeps a percentage, compare your break-even with what reaches you per mile, not with what the customer pays.</li>
+        <li><strong>Weeks the van sits.</strong> The monthly bills arrive whether you run or not. Enter an average week, not your best one.</li>
+        <li><strong>Replacing the van.</strong> A paid-off van isn't free. Put what you should be setting aside for the next one in the van payment box.</li>
+      </ul>
+
+      <h2>Let FuelPilot plan the stops</h2>
+      <p>Fuel is the one cost here you can change on every run. FuelPilot is a navigation app that plans your fuel stops. With FuelPilot Pro, Fuel Autopilot plans every stop for the trip from your tank size, your reserve and your real MPG, and picks the cheapest station it finds on or near your route that you can reach. Save your fuel cards and memberships and the price shown is your price.</p>
+      <p>Pro also keeps a full logbook of the trips you navigate, with mileage and fuel exports for tax time. See the <a href="/mileage-log/">mileage log</a>. FuelPilot has no load board and won't find you freight. Prices in the app come from a data provider and can be out of date or wrong, so check the pump.</p>
+      <p>Navigation is free. Pro is $7.99 a month or $49.99 a year with a 7-day free trial.</p>
+      <p class="cta-row"><a class="store-link" href="https://apps.apple.com/app/id6823442691" rel="noopener noreferrer">Download on the App Store</a> <a class="store-link" href="https://play.google.com/store/apps/details?id=com.ghostsystems.fuelpilot" rel="noopener noreferrer">Get it on Google Play</a></p>
+
+      <h2>Questions</h2>
+      <!-- faq -->
+      <h3>What should a cargo van charge per mile?</h3>
+      <p>At least your own break-even rate per loaded mile, with your pay included. That number is different for every van: it depends on your payment, insurance, MPG, how many miles you run and how many of them are empty. A rate that works for someone with a paid-off van can lose money for you.</p>
+
+      <h3>Do deadhead miles to the pickup count?</h3>
+      <p>Yes. You burn fuel and wear out the van on every mile, paid or not. Add the miles to the pickup to the loaded miles, multiply by your cost per mile for all miles, and compare that with what the load pays.</p>
+
+      <h3>Should I include my own pay in my cost per mile?</h3>
+      <p>Yes. Without it, break-even means the van's bills are covered and you worked for nothing. Enter what you need to take home each week and the rate shown covers that too. Clear the box to see the van's costs alone.</p>
+
+      <h3>Is a gas or a diesel van cheaper per mile?</h3>
+      <p>Run the calculator twice, once with each van's MPG and fuel price. The fuel menu switches the starting price between the US average for diesel and for regular gas. The <a href="/tools/gas-vs-diesel-towing-cost-calculator/">gas vs diesel calculator</a> shows the MPG a diesel needs to tie a gas engine on fuel, and it works for vans if you enter each van's loaded MPG.</p>
+
+      <h3>Does it work for a box truck, or a pickup and trailer?</h3>
+      <p>The math is the same for any vehicle that's paid by the loaded mile. If you pull a trailer with its own payment, the <a href="/tools/hot-shot-cost-per-mile-calculator/">hot shot cost per mile calculator</a> has a box for it.</p>
+      <!-- /faq -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/towing/">Towing and RVs</a>
+        <a href="/big-rig/">Truckers</a>
+        <a href="/mileage-log/">Mileage log</a>
+        <a href="/tools/">Free calculators</a>
+        <a href="/blog/">Blog</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms of use</a>
+        <a href="/delete-account/">Delete your account</a>
+      </nav>
+      <p>FuelPilot is a planning tool. Routes, clearances, stations and prices can be wrong or out of date. Always follow road signs and use your own judgment. See the <a href="/terms/">terms of use</a>.</p>
+      <p>Questions? <a href="mailto:support@fuelpilotapp.com">support@fuelpilotapp.com</a></p>
+      <p>&copy; 2026 Ghost Systems LLC</p>
+    </div>
+  </footer>
+</body>
+</html>

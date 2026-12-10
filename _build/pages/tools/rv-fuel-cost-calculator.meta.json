@@ -1,0 +1,8 @@
+{
+ "title": "RV fuel cost calculator: Class A, B, C and towables | FuelPilot",
+ "description": "Work out RV trip fuel cost, gallons, cost per mile and fuel stops from your own MPG and tank size. Add generator hours and split it per person per night.",
+ "kind": "calc",
+ "published": "2026-12-10",
+ "card": "Trip fuel cost, gallons and fuel stops for a motorhome or trailer, with generator fuel and cost per person per night.",
+ "script": "assets/tools/rv-fuel.js"
+}

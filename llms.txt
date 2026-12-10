@@ -25,10 +25,14 @@ Key facts:
 - [Big Rig, for truckers](https://fuelpilotapp.com/big-rig/): truck GPS with fuel planning and IFTA for semis, hot shots and RVs
 - [Mileage log](https://fuelpilotapp.com/mileage-log/): automatic trip log and exports for work drivers
 - [Support and FAQ](https://fuelpilotapp.com/support/): setup, fuel prices, Autopilot, navigation, exports, subscriptions
-- [Free fuel calculators](https://fuelpilotapp.com/tools/): trip fuel cost, towing range per tank, hot shot cost per mile
+- [Free fuel calculators](https://fuelpilotapp.com/tools/): trip fuel cost, towing range, fuel stops, gas vs diesel towing, RV fuel cost, hot shot and cargo van cost per mile
 - [Trip fuel cost calculator](https://fuelpilotapp.com/tools/trip-fuel-cost-calculator/): fuel cost, gallons and cost per mile for a trip
 - [Towing range calculator](https://fuelpilotapp.com/tools/towing-range-calculator/): range per tank while towing and miles between fuel stops
 - [Hot shot cost per mile calculator](https://fuelpilotapp.com/tools/hot-shot-cost-per-mile-calculator/): cost per mile and break-even rate per loaded mile
+- [Fuel stops calculator](https://fuelpilotapp.com/tools/fuel-stops-calculator/): how many fuel stops a trip needs and where each one falls, from tank size, MPG and reserve
+- [Gas vs diesel towing cost calculator](https://fuelpilotapp.com/tools/gas-vs-diesel-towing-cost-calculator/): fuel cost per mile for a gas and a diesel truck when towing, and the MPG the diesel needs to break even
+- [RV fuel cost calculator](https://fuelpilotapp.com/tools/rv-fuel-cost-calculator/): trip fuel cost, fuel stops and generator fuel for a motorhome or tow rig
+- [Cargo van cost per mile calculator](https://fuelpilotapp.com/tools/cargo-van-cost-per-mile-calculator/): cost per mile and break-even rate per loaded mile for cargo van and Sprinter expediters
 - [Best gas apps for road trips](https://fuelpilotapp.com/blog/best-gas-apps-for-road-trips/): FuelPilot, GasBuddy, iExit, Upside, Kibi, Roadtrippers, Google Maps, Waze compared
 - [FuelPilot vs MileIQ vs Everlance](https://fuelpilotapp.com/blog/fuelpilot-vs-mileiq-vs-everlance/): mileage tracker apps for work compared
 - [IFTA mileage log apps](https://fuelpilotapp.com/blog/ifta-mileage-tracking-app/): who needs IFTA, due dates, and ways to track miles by state

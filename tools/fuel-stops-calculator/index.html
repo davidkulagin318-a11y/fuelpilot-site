@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Fuel stop calculator: how many fuel stops will my trip need? | FuelPilot</title>
+  <meta name="description" content="Find how many fuel stops a trip needs and the mile to make each one by, from your tank size, MPG, starting fuel and the reserve you want to keep.">
+  <meta name="apple-itunes-app" content="app-id=6823442691">
+  <link rel="canonical" href="https://fuelpilotapp.com/tools/fuel-stops-calculator/">
+  <meta name="theme-color" content="#0f0f10">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FuelPilot">
+  <meta property="og:title" content="Fuel stop calculator: how many fuel stops will my trip need? | FuelPilot">
+  <meta property="og:description" content="Find how many fuel stops a trip needs and the mile to make each one by, from your tank size, MPG, starting fuel and the reserve you want to keep.">
+  <meta property="og:image" content="https://fuelpilotapp.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/barlow-semi-condensed-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/barlow-semi-condensed-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/tools/fuel-stops.js" defer></script>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "FuelPilot",
+     "item": "https://fuelpilotapp.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Free tools",
+     "item": "https://fuelpilotapp.com/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Fuel stop calculator",
+     "item": "https://fuelpilotapp.com/tools/fuel-stops-calculator/"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Fuel stop calculator",
+   "description": "Find how many fuel stops a trip needs and the mile to make each one by, from your tank size, MPG, starting fuel and the reserve you want to keep.",
+   "url": "https://fuelpilotapp.com/tools/fuel-stops-calculator/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Ghost Systems LLC",
+    "url": "https://fuelpilotapp.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://fuelpilotapp.com/assets/icon-512.png"
+    }
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://fuelpilotapp.com/tools/fuel-stops-calculator/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many fuel stops will I need on a road trip?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Multiply your tank size by your MPG, take off the reserve you want to keep, and divide the trip miles by that. Round up and subtract one if you leave with a full tank. A 36-gallon tank at 9 MPG with a quarter kept in reserve covers 243 miles, so a 900-mile trip needs 3 stops."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How far can I drive between fuel stops?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tank size × MPG × the share of the tank you're willing to use. With a 30-gallon tank at 12 MPG and a quarter tank held back, that's 30 × 12 × 0.75, or 270 miles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I fill the tank all the way at every stop?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It's the simplest plan and it means the fewest stops. A partial fill makes sense when fuel is cheaper farther along and you only need enough to get there with your reserve. Lower the fill level in the calculator to see how many more stops that takes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work for towing, RVs and trucks with big tanks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The math is the same for any vehicle. Enter the MPG you get in the setup you'll be driving, such as your towing MPG, and the gallons your tank or tanks really hold."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there an app that plans fuel stops along a route?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. FuelPilot's Fuel Autopilot plans every fuel stop for a trip from your tank size, reserve and real MPG, picks the cheapest station it finds on or near your route that you can reach, and adds the stops to your directions. It comes with FuelPilot Pro, $7.99 a month or $49.99 a year with a 7-day free trial, and new users get one free Autopilot drive."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="FuelPilot home">
+        <img src="/assets/icon-128.png" width="40" height="40" alt="">
+        FuelPilot
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <p class="crumbs"><a href="/tools/">Free tools</a></p>
+      <h1>Fuel stop calculator</h1>
+      <p class="summary">How many fuel stops will your trip need? Enter the trip miles, your tank size and your MPG, plus the fuel you're starting with and the reserve you want to keep. You'll get the number of stops, the mile you have to make each one by, the gallons you'll buy and the fuel left when you arrive.</p>
+
+      <form class="calc" data-calc="fuelstops" novalidate>
+        <p class="note">Example numbers are filled in so you can see how it works. Replace them with your own.</p>
+        <div class="calc-grid">
+          <label>Trip distance <span class="unit">miles</span><input name="miles" type="number" inputmode="decimal" min="0" step="any" value="1200" required></label>
+          <label>Tank size <span class="unit">gallons</span><input name="tank" type="number" inputmode="decimal" min="0" step="any" value="30" required></label>
+          <label>Your MPG <span class="unit">towing MPG if you're towing</span><input name="mpg" type="number" inputmode="decimal" min="0" step="any" value="12" required></label>
+          <label>Fuel in the tank at the start <span class="unit">% full</span><input name="start" type="number" inputmode="decimal" min="0" max="100" step="any" value="100"></label>
+          <label>Reserve to keep <span class="unit">% of tank</span><input name="reserve" type="number" inputmode="decimal" min="0" max="90" step="any" value="25"></label>
+          <label>Fill to at each stop <span class="unit">% full</span><input name="fill" type="number" inputmode="decimal" min="0" max="100" step="any" value="100"></label>
+          <label>Minutes per stop <span class="unit">optional</span><input name="minutes" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="e.g. 15"></label>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <p class="calc-big"><span data-out="stops">—</span> <span class="calc-big-label" data-label>fuel stops needed</span></p>
+          <dl>
+            <div><dt>Range on a full tank</dt><dd data-out="full-range">—</dd></div>
+            <div><dt>First stop within <span class="unit">on the fuel you start with</span></dt><dd data-out="first-leg">—</dd></div>
+            <div><dt>Usable miles between stops <span class="unit">after a fill, reserve untouched</span></dt><dd data-out="between">—</dd></div>
+            <div><dt>Fuel left on arrival</dt><dd data-out="arrival">—</dd></div>
+            <div><dt>Gallons bought on the way</dt><dd data-out="bought">—</dd></div>
+            <div><dt>Gallons burned</dt><dd data-out="burned">—</dd></div>
+            <div><dt>Time added by stops</dt><dd data-out="time">—</dd></div>
+          </dl>
+          <div data-stops hidden>
+            <p class="note">Stop by these points, in miles from the start. Each one is the last place you can stop without dipping into your reserve.</p>
+            <ol></ol>
+          </div>
+          <p class="calc-error" data-out="error" hidden></p>
+        </div>
+        <p class="note">Nothing you enter leaves your browser.</p>
+        <noscript><p class="note">This calculator needs JavaScript. The math is below.</p></noscript>
+      </form>
+
+      <h2>How it's worked out</h2>
+      <ul>
+        <li><strong>Range on a full tank</strong> = tank size × MPG</li>
+        <li><strong>First stop within</strong> = full-tank range × (starting level − reserve) ÷ 100</li>
+        <li><strong>Usable miles between stops</strong> = full-tank range × (fill level − reserve) ÷ 100</li>
+        <li><strong>Stops</strong>: drive until the tank is down to your reserve, fill to your fill level, and repeat until the fuel on board reaches the end of the trip with the reserve still in the tank</li>
+        <li><strong>Fuel left on arrival</strong> = fuel after the last fill − miles left ÷ MPG</li>
+        <li><strong>Time added</strong> = stops × minutes per stop</li>
+      </ul>
+      <p>Example: a 900-mile tow with a 36-gallon tank at 9 MPG. A full tank is 324 miles. Keeping a quarter tank in reserve leaves 243 miles between stops, so you have to stop by mile 243, mile 486 and mile 729.</p>
+      <p>That's 3 stops at 27 gallons each, 81 gallons bought. You burn 100 gallons and arrive with 17 in the tank, a little under half. At 15 minutes a stop, the stops add 45 minutes.</p>
+      <p>Leave with half a tank instead and the first stop has to come by mile 81, and the trip takes 4 stops.</p>
+
+      <h2>How to use the stop-by points</h2>
+      <ul>
+        <li><strong>They're deadlines.</strong> Each point is the farthest you can go with your reserve untouched. Stop at the last station you like before it, not at the first one after.</li>
+        <li><strong>Stopping early moves the rest.</strong> If you fill up 40 miles before a point, every later point comes 40 miles sooner too. Change the trip distance and starting fuel to re-run it from where you are.</li>
+        <li><strong>Look at what comes after each point.</strong> If the next stretch has few stations, fill before it even if the tank isn't low. The guide to <a href="/blog/how-to-plan-fuel-stops-when-towing/">planning fuel stops when towing</a> covers the long empty stretches.</li>
+        <li><strong>Use a careful MPG.</strong> Hills, headwinds and speed all cut it. Enter the worst full-tank MPG you've measured, not the best.</li>
+        <li><strong>Use gallons you can really burn.</strong> For tank size, use what it takes to fill from near empty. With two tanks, add them together.</li>
+        <li><strong>Reserve.</strong> A quarter tank is a common rule. Keep more in remote country, in winter or when towing.</li>
+      </ul>
+      <p>Don't know your range with a trailer on? The <a href="/tools/towing-range-calculator/">towing range calculator</a> estimates it. For what the fuel will cost, use the <a href="/tools/trip-fuel-cost-calculator/">trip fuel cost calculator</a> or the <a href="/tools/rv-fuel-cost-calculator/">RV fuel cost calculator</a>.</p>
+
+      <h2>Let FuelPilot plan the stops</h2>
+      <p>This worksheet tells you how many stops and roughly where. It doesn't know where the stations are, which ones you can get into, or what any of them charge.</p>
+      <p>FuelPilot is a navigation app that picks the actual stations. With FuelPilot Pro, Fuel Autopilot plans every fuel stop for the whole trip from your tank size, your reserve and your real MPG, picks the cheapest station it finds on or near your route that you can reach, and re-checks as you drive. Each stop goes into your turn-by-turn directions, so it navigates you there.</p>
+      <p>Prices in the app come from HERE Technologies and can differ from the pump, so the price on the pump is the one you pay. Navigation is free, and new users get one free Autopilot drive. Pro is $7.99 a month or $49.99 a year with a 7-day free trial.</p>
+      <p class="cta-row"><a class="store-link" href="https://apps.apple.com/app/id6823442691" rel="noopener noreferrer">Download on the App Store</a> <a class="store-link" href="https://play.google.com/store/apps/details?id=com.ghostsystems.fuelpilot" rel="noopener noreferrer">Get it on Google Play</a></p>
+
+      <h2>Questions</h2>
+      <!-- faq -->
+      <h3>How many fuel stops will I need on a road trip?</h3>
+      <p>Multiply your tank size by your MPG, take off the reserve you want to keep, and divide the trip miles by that. Round up and subtract one if you leave with a full tank. A 36-gallon tank at 9 MPG with a quarter kept in reserve covers 243 miles, so a 900-mile trip needs 3 stops.</p>
+
+      <h3>How far can I drive between fuel stops?</h3>
+      <p>Tank size × MPG × the share of the tank you're willing to use. With a 30-gallon tank at 12 MPG and a quarter tank held back, that's 30 × 12 × 0.75, or 270 miles.</p>
+
+      <h3>Should I fill the tank all the way at every stop?</h3>
+      <p>It's the simplest plan and it means the fewest stops. A partial fill makes sense when fuel is cheaper farther along and you only need enough to get there with your reserve. Lower the fill level in the calculator to see how many more stops that takes.</p>
+
+      <h3>Does it work for towing, RVs and trucks with big tanks?</h3>
+      <p>Yes. The math is the same for any vehicle. Enter the MPG you get in the setup you'll be driving, such as your towing MPG, and the gallons your tank or tanks really hold.</p>
+
+      <h3>Is there an app that plans fuel stops along a route?</h3>
+      <p>Yes. FuelPilot's Fuel Autopilot plans every fuel stop for a trip from your tank size, reserve and real MPG, picks the cheapest station it finds on or near your route that you can reach, and adds the stops to your directions. It comes with FuelPilot Pro, $7.99 a month or $49.99 a year with a 7-day free trial, and new users get one free Autopilot drive.</p>
+      <!-- /faq -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/towing/">Towing and RVs</a>
+        <a href="/big-rig/">Truckers</a>
+        <a href="/mileage-log/">Mileage log</a>
+        <a href="/tools/">Free calculators</a>
+        <a href="/blog/">Blog</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms of use</a>
+        <a href="/delete-account/">Delete your account</a>
+      </nav>
+      <p>FuelPilot is a planning tool. Routes, clearances, stations and prices can be wrong or out of date. Always follow road signs and use your own judgment. See the <a href="/terms/">terms of use</a>.</p>
+      <p>Questions? <a href="mailto:support@fuelpilotapp.com">support@fuelpilotapp.com</a></p>
+      <p>&copy; 2026 Ghost Systems LLC</p>
+    </div>
+  </footer>
+</body>
+</html>

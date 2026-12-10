@@ -25,10 +25,14 @@ Key facts:
 - [Big Rig, for truckers](https://fuelpilotapp.com/big-rig/): truck GPS with fuel planning and IFTA for semis, hot shots and RVs
 - [Mileage log](https://fuelpilotapp.com/mileage-log/): automatic trip log and exports for work drivers
 - [Support and FAQ](https://fuelpilotapp.com/support/): setup, fuel prices, Autopilot, navigation, exports, subscriptions
-- [Free fuel calculators](https://fuelpilotapp.com/tools/): trip fuel cost, towing range per tank, hot shot cost per mile
+- [Free fuel calculators](https://fuelpilotapp.com/tools/): trip fuel cost, towing range, fuel stops, gas vs diesel towing, RV fuel cost, hot shot and cargo van cost per mile
 - [Trip fuel cost calculator](https://fuelpilotapp.com/tools/trip-fuel-cost-calculator/): fuel cost, gallons and cost per mile for a trip
 - [Towing range calculator](https://fuelpilotapp.com/tools/towing-range-calculator/): range per tank while towing and miles between fuel stops
 - [Hot shot cost per mile calculator](https://fuelpilotapp.com/tools/hot-shot-cost-per-mile-calculator/): cost per mile and break-even rate per loaded mile
+- [Fuel stops calculator](https://fuelpilotapp.com/tools/fuel-stops-calculator/): how many fuel stops a trip needs and where each one falls, from tank size, MPG and reserve
+- [Gas vs diesel towing cost calculator](https://fuelpilotapp.com/tools/gas-vs-diesel-towing-cost-calculator/): fuel cost per mile for a gas and a diesel truck when towing, and the MPG the diesel needs to break even
+- [RV fuel cost calculator](https://fuelpilotapp.com/tools/rv-fuel-cost-calculator/): trip fuel cost, fuel stops and generator fuel for a motorhome or tow rig
+- [Cargo van cost per mile calculator](https://fuelpilotapp.com/tools/cargo-van-cost-per-mile-calculator/): cost per mile and break-even rate per loaded mile for cargo van and Sprinter expediters
 - [Best gas apps for road trips](https://fuelpilotapp.com/blog/best-gas-apps-for-road-trips/): FuelPilot, GasBuddy, iExit, Upside, Kibi, Roadtrippers, Google Maps, Waze compared
 - [FuelPilot vs MileIQ vs Everlance](https://fuelpilotapp.com/blog/fuelpilot-vs-mileiq-vs-everlance/): mileage tracker apps for work compared
 - [IFTA mileage log apps](https://fuelpilotapp.com/blog/ifta-mileage-tracking-app/): who needs IFTA, due dates, and ways to track miles by state
@@ -662,6 +666,126 @@ From HERE Technologies. GasBuddy's prices are reported by its users. Any app's p
 Yes. Both work in the United States and Canada.
 David Kulagin is a diesel mechanic who hauls for work. He founded Ghost Systems LLC, which makes FuelPilot.
 
+## Free calculator (https://fuelpilotapp.com/tools/cargo-van-cost-per-mile-calculator/)
+
+### Cargo van and Sprinter cost per mile calculator
+For expediters and cargo van owner-operators. Enter your weekly miles, deadhead, MPG, fuel price, tolls, van payment, insurance, subscriptions and what you need to take home. You'll get what every mile costs you and the rate per loaded mile a load has to pay before it's worth taking.
+### How it's worked out
+- Fuel per mile = fuel price ÷ MPG
+- Running cost per mile = fuel + maintenance and tires + weekly tolls ÷ weekly miles
+- Fixed cost per mile = monthly bills ÷ (weekly miles × 52 ÷ 12)
+- Your pay per mile = weekly pay ÷ weekly miles
+- Cost per mile, all miles = running + fixed + your pay
+- Rate needed per loaded mile = cost per mile ÷ (1 − deadhead ÷ 100)
+Example: a van runs 2,000 miles a week at 16 MPG with diesel at $5.50. Fuel is about 34¢ a mile. Add 10¢ for maintenance and tires and $40 a week in tolls, which is 2¢ a mile, and running costs come to about 46¢.
+Monthly bills of $1,380 over about 8,667 miles add about 16¢. Paying yourself $900 a week adds 45¢. That's about $1.07 for every mile the van turns. With 30% deadhead only 1,400 of the 2,000 miles are paid, so each loaded mile has to bring in about $1.53, and the week has to gross about $2,146.
+### Check a load before you take it
+A load offer quotes the loaded miles. Your van also drives to the pickup. Add those miles on, multiply by your cost per mile for all miles, and compare the answer with what the load pays.
+With the example above, a 400-mile load with 80 miles to the pickup is 480 miles of cost, about $515. If it pays $560, it covers your costs and your pay with about $45 left. If it pays $480, you're paying to haul it.
+The deadhead percentage in the calculator does the same job over a whole week. Use your real split from the last month or two, not the split you'd like to have.
+### What's not in the number
+- Taxes. Income and self-employment tax depend on your situation. Your own pay in the calculator is before those.
+- A carrier's cut. If you're leased on and the carrier keeps a percentage, compare your break-even with what reaches you per mile, not with what the customer pays.
+- Weeks the van sits. The monthly bills arrive whether you run or not. Enter an average week, not your best one.
+- Replacing the van. A paid-off van isn't free. Put what you should be setting aside for the next one in the van payment box.
+### Let FuelPilot plan the stops
+Fuel is the one cost here you can change on every run. FuelPilot is a navigation app that plans your fuel stops. With FuelPilot Pro, Fuel Autopilot plans every stop for the trip from your tank size, your reserve and your real MPG, and picks the cheapest station it finds on or near your route that you can reach. Save your fuel cards and memberships and the price shown is your price.
+Pro also keeps a full logbook of the trips you navigate, with mileage and fuel exports for tax time. See the mileage log. FuelPilot has no load board and won't find you freight. Prices in the app come from a data provider and can be out of date or wrong, so check the pump.
+Navigation is free. Pro is $7.99 a month or $49.99 a year with a 7-day free trial.
+### Questions
+#### What should a cargo van charge per mile?
+At least your own break-even rate per loaded mile, with your pay included. That number is different for every van: it depends on your payment, insurance, MPG, how many miles you run and how many of them are empty. A rate that works for someone with a paid-off van can lose money for you.
+#### Do deadhead miles to the pickup count?
+Yes. You burn fuel and wear out the van on every mile, paid or not. Add the miles to the pickup to the loaded miles, multiply by your cost per mile for all miles, and compare that with what the load pays.
+#### Should I include my own pay in my cost per mile?
+Yes. Without it, break-even means the van's bills are covered and you worked for nothing. Enter what you need to take home each week and the rate shown covers that too. Clear the box to see the van's costs alone.
+#### Is a gas or a diesel van cheaper per mile?
+Run the calculator twice, once with each van's MPG and fuel price. The fuel menu switches the starting price between the US average for diesel and for regular gas. The gas vs diesel calculator shows the MPG a diesel needs to tie a gas engine on fuel, and it works for vans if you enter each van's loaded MPG.
+#### Does it work for a box truck, or a pickup and trailer?
+The math is the same for any vehicle that's paid by the loaded mile. If you pull a trailer with its own payment, the hot shot cost per mile calculator has a box for it.
+
+## Free calculator (https://fuelpilotapp.com/tools/fuel-stops-calculator/)
+
+### Fuel stop calculator
+How many fuel stops will your trip need? Enter the trip miles, your tank size and your MPG, plus the fuel you're starting with and the reserve you want to keep. You'll get the number of stops, the mile you have to make each one by, the gallons you'll buy and the fuel left when you arrive.
+### How it's worked out
+- Range on a full tank = tank size × MPG
+- First stop within = full-tank range × (starting level − reserve) ÷ 100
+- Usable miles between stops = full-tank range × (fill level − reserve) ÷ 100
+- Stops: drive until the tank is down to your reserve, fill to your fill level, and repeat until the fuel on board reaches the end of the trip with the reserve still in the tank
+- Fuel left on arrival = fuel after the last fill − miles left ÷ MPG
+- Time added = stops × minutes per stop
+Example: a 900-mile tow with a 36-gallon tank at 9 MPG. A full tank is 324 miles. Keeping a quarter tank in reserve leaves 243 miles between stops, so you have to stop by mile 243, mile 486 and mile 729.
+That's 3 stops at 27 gallons each, 81 gallons bought. You burn 100 gallons and arrive with 17 in the tank, a little under half. At 15 minutes a stop, the stops add 45 minutes.
+Leave with half a tank instead and the first stop has to come by mile 81, and the trip takes 4 stops.
+### How to use the stop-by points
+- They're deadlines. Each point is the farthest you can go with your reserve untouched. Stop at the last station you like before it, not at the first one after.
+- Stopping early moves the rest. If you fill up 40 miles before a point, every later point comes 40 miles sooner too. Change the trip distance and starting fuel to re-run it from where you are.
+- Look at what comes after each point. If the next stretch has few stations, fill before it even if the tank isn't low. The guide to planning fuel stops when towing covers the long empty stretches.
+- Use a careful MPG. Hills, headwinds and speed all cut it. Enter the worst full-tank MPG you've measured, not the best.
+- Use gallons you can really burn. For tank size, use what it takes to fill from near empty. With two tanks, add them together.
+- Reserve. A quarter tank is a common rule. Keep more in remote country, in winter or when towing.
+Don't know your range with a trailer on? The towing range calculator estimates it. For what the fuel will cost, use the trip fuel cost calculator or the RV fuel cost calculator.
+### Let FuelPilot plan the stops
+This worksheet tells you how many stops and roughly where. It doesn't know where the stations are, which ones you can get into, or what any of them charge.
+FuelPilot is a navigation app that picks the actual stations. With FuelPilot Pro, Fuel Autopilot plans every fuel stop for the whole trip from your tank size, your reserve and your real MPG, picks the cheapest station it finds on or near your route that you can reach, and re-checks as you drive. Each stop goes into your turn-by-turn directions, so it navigates you there.
+Prices in the app come from HERE Technologies and can differ from the pump, so the price on the pump is the one you pay. Navigation is free, and new users get one free Autopilot drive. Pro is $7.99 a month or $49.99 a year with a 7-day free trial.
+### Questions
+#### How many fuel stops will I need on a road trip?
+Multiply your tank size by your MPG, take off the reserve you want to keep, and divide the trip miles by that. Round up and subtract one if you leave with a full tank. A 36-gallon tank at 9 MPG with a quarter kept in reserve covers 243 miles, so a 900-mile trip needs 3 stops.
+#### How far can I drive between fuel stops?
+Tank size × MPG × the share of the tank you're willing to use. With a 30-gallon tank at 12 MPG and a quarter tank held back, that's 30 × 12 × 0.75, or 270 miles.
+#### Should I fill the tank all the way at every stop?
+It's the simplest plan and it means the fewest stops. A partial fill makes sense when fuel is cheaper farther along and you only need enough to get there with your reserve. Lower the fill level in the calculator to see how many more stops that takes.
+#### Does it work for towing, RVs and trucks with big tanks?
+Yes. The math is the same for any vehicle. Enter the MPG you get in the setup you'll be driving, such as your towing MPG, and the gallons your tank or tanks really hold.
+#### Is there an app that plans fuel stops along a route?
+Yes. FuelPilot's Fuel Autopilot plans every fuel stop for a trip from your tank size, reserve and real MPG, picks the cheapest station it finds on or near your route that you can reach, and adds the stops to your directions. It comes with FuelPilot Pro, $7.99 a month or $49.99 a year with a 7-day free trial, and new users get one free Autopilot drive.
+
+## Free calculator (https://fuelpilotapp.com/tools/gas-vs-diesel-towing-cost-calculator/)
+
+### Gas vs diesel towing cost calculator
+A diesel only costs less to fuel when its towing MPG beats the gas truck's by more than diesel costs over gas at the pump. Enter both trucks' towing MPG and both prices to see the fuel cost per mile for each, the difference over the miles you tow, the MPG the diesel needs just to tie, and how many miles it takes to pay back the diesel's higher price.
+### How it's worked out
+- Fuel per mile = price per gallon ÷ towing MPG
+- Cost for your miles = (fuel per mile + DEF per mile) × miles towed
+- Break-even diesel MPG = gas MPG × diesel price ÷ gas price
+- Break-even with DEF, shown in the note under the results when you enter DEF = diesel price ÷ (gas fuel per mile − DEF per mile)
+- Miles to pay back the premium = extra purchase price ÷ (gas cost per mile − diesel cost per mile)
+Example: say gas is $3.50, diesel is $5.50, the gas truck tows at 9 MPG and the diesel at 12. Gas works out to about 38.9¢ a mile and diesel to about 45.8¢. Over 5,000 towing miles that's about $1,944 for gas and $2,292 for diesel, so the gas truck costs about $347 less to fuel. The diesel would have to tow at about 14.1 MPG to tie.
+Now bring the prices closer: gas $4.00, diesel $4.20, 8 MPG against 12, and 3¢ a mile for DEF. Gas is 50¢ a mile and the diesel is 38¢ with DEF. The diesel saves 12¢ a mile, so if it cost $9,000 more to buy, fuel pays that back after 75,000 towing miles.
+### The break-even MPG is the number to watch
+Divide the diesel price by the gas price. That's how much better the diesel's towing MPG has to be. If diesel costs 25% more than gas, the diesel has to get 25% more miles per gallon with the same trailer just to tie. Anything past that is the saving.
+Both prices move every week, and not together. A diesel that wins on fuel one season can lose the next without either truck changing. Run it again when the gap at the pump changes.
+### Getting honest numbers
+- Compare the same job. Both MPG figures should be for the same trailer at the same speed. Sticker and dash numbers are no use here.
+- Use fill-ups. Fill the tank, tow, fill again, and divide the miles by the gallons it took. Do it over two or three tanks. The towing fuel guide walks through it.
+- If you only own one of the trucks, ask someone who tows a trailer like yours with the other one, then run the calculator with a low guess and a high guess. If the answer flips between the two, fuel won't settle it for you.
+- DEF per mile. If the diesel uses diesel exhaust fluid, divide what you spent on it by the miles you drove on it. Leave the box blank if you don't know yet.
+- The payback only counts towing miles. The truck also drives empty. Run the calculator a second time with each truck's unloaded MPG and your empty miles, and add the two results.
+### Fuel is only part of the choice
+This calculator answers one question: which truck costs less to fuel for the towing you do. It can't price the rest, and for a lot of people the rest is why they buy the diesel.
+- Torque. A diesel makes its pulling power low in the rev range. With a heavy trailer on a long grade, that's the difference between holding a gear and hunting for one.
+- Engine braking. A diesel with an exhaust brake holds your speed down a grade without leaning on the service brakes. With a heavy trailer behind you, that matters more than a few cents a mile.
+- Resale. Look at what used gas and diesel trucks of the same year and trim sell for near you. If the diesel is worth more when you sell, take that off the premium before you enter it.
+- Upkeep. Ask a shop what routine service costs on each engine, and what the diesel's fuel filters and emissions parts cost to look after. Add the difference to the premium, or to the per-mile box.
+- How heavy and how often. A light trailer a few weekends a year and a heavy fifth wheel every week are different decisions, even at the same fuel prices.
+If the trailer is near the top of what the gas truck is rated to pull, the fuel math comes second. Check each truck's tow rating in the owner's manual and its payload on the door-jamb sticker first.
+### Let FuelPilot plan the stops
+Whichever truck you tow with, where you fill up changes the bill. FuelPilot is a navigation app that plans your fuel stops. It learns your real MPG from your fill-ups, and with FuelPilot Pro, towing mode adjusts your range for the trailer and Fuel Autopilot picks the cheapest station it finds on or near your route that you can reach, for every stop on the trip.
+Prices in the app come from a data provider and can be out of date or wrong, so the price on the pump is the one you pay. Navigation is free. Pro is $7.99 a month or $49.99 a year with a 7-day free trial. More about towing with FuelPilot.
+### Questions
+#### Is it cheaper to tow with gas or diesel?
+On fuel alone, the diesel is cheaper only when its towing MPG beats the gas truck's by a bigger percentage than diesel costs over gas. Work out fuel per mile for each: price per gallon ÷ towing MPG. The lower number wins, and it can change when prices do.
+#### What is the break-even MPG for a diesel?
+It's the towing MPG the diesel needs to match the gas truck's fuel cost per mile: gas MPG × diesel price ÷ gas price. With gas at $3.50, diesel at $5.50 and a gas truck towing at 9 MPG, the diesel has to tow at about 14.1 MPG to tie.
+#### How many miles does it take to pay back a diesel?
+Divide the extra purchase price by what the diesel saves per mile. If it saves 12¢ a mile and cost $9,000 more, that's 75,000 miles. If the diesel doesn't cost less per mile at today's prices, fuel never pays it back, and the reasons to buy it are towing ability and resale.
+#### How do I work out DEF cost per mile?
+Add up what you spent on diesel exhaust fluid over a stretch of driving and divide by the miles you drove in that stretch. Use your own receipts rather than a rule of thumb.
+#### Does the calculator work when I'm not towing?
+Yes. The math is the same. Put in each truck's unloaded MPG and the miles you drive without the trailer. For the cost of one trip in one vehicle, use the trip fuel cost calculator.
+
 ## Free calculator (https://fuelpilotapp.com/tools/hot-shot-cost-per-mile-calculator/)
 
 ### Hot shot cost per mile calculator
@@ -673,7 +797,7 @@ Work out what every mile really costs your hot shot or owner-operator truck: fue
 - Total cost per mile = fuel + maintenance and tires + monthly costs per mile
 - Break-even rate per loaded mile = total cost per mile ÷ (1 − empty miles ÷ 100)
 The last step matters most. You pay for every mile, but you're only paid for the loaded ones. With 15% of your miles empty, every loaded mile has to cover about 1.18 miles of cost.
-Example, using the numbers filled in above with diesel at $5.94: fuel is about 59¢ a mile, running costs about 74¢, and $2,500 a month in fixed costs over about 10,833 miles adds about 23¢. That's about 97¢ for every mile driven, or about $1.15 per loaded mile just to break even, before you pay yourself.
+Example, with diesel at $5.94 and the other numbers filled in above: fuel is about 59¢ a mile, running costs about 74¢, and $2,500 a month in fixed costs over about 10,833 miles adds about 23¢. That's about 97¢ for every mile driven, or about $1.15 per loaded mile just to break even, before you pay yourself.
 ### What's not included
 - Taxes. Income and self-employment tax, and any fuel tax you settle through IFTA, depend on your situation.
 - Tolls, scales and lumpers. Add a monthly average under Everything else.
@@ -689,6 +813,51 @@ There isn't one number. It depends on your truck, your payments, insurance, MPG 
 You pay for empty miles but aren't paid for them, so their cost has to come out of your loaded miles. Divide your cost per mile by the share of miles that are loaded. At 15% empty, multiply by about 1.18.
 #### Does it work for a semi?
 Yes. The math is the same for any truck. Put in your own MPG, miles and monthly costs.
+
+## Free calculator (https://fuelpilotapp.com/tools/rv-fuel-cost-calculator/)
+
+### RV fuel cost calculator
+Enter your trip miles, your RV's real MPG and the fuel price to see what the drive will cost, how many gallons it takes and how many fuel stops to plan with a reserve left in the tank. It works for a Class A, B or C motorhome or a truck pulling a trailer, gas or diesel. Add generator hours, people and nights to get the cost per person per night.
+### How it's worked out
+- Miles driven = one-way miles, doubled for a round trip
+- Gallons = miles driven ÷ MPG
+- Driving fuel cost = gallons × price per gallon
+- Miles between stops = tank size × MPG × (1 − reserve ÷ 100)
+- Fuel stops = miles driven ÷ miles between stops, rounded up, minus one because you leave full
+- Generator fuel = hours × gallons per hour × its fuel price
+- Per person, per night = all fuel ÷ people ÷ nights
+Example: 600 miles each way at 8 MPG is 1,200 miles and 150 gallons. At $3.50 a gallon that's $525, or about 44¢ a mile. A 55-gallon tank at 8 MPG is 440 miles on a full tank. Keep a quarter in reserve and you have 330 miles between stops, so plan on 3 stops.
+Run the generator 20 hours at 0.6 gallons an hour and that's 12 more gallons, $42. The total is $567. Split between 4 people over 5 nights, it's $141.75 each, or $28.35 a person per night.
+### Find your RV's real MPG
+This page doesn't list an MPG for each class of RV. The real number depends on the chassis, the weight you carry, what you tow and how fast you drive, and a figure from a chart can be far enough off to wreck the budget. Two fill-ups give you your own:
+- Fill the tank until the pump clicks off. Write down the odometer or reset a trip meter.
+- Drive the way you will on the trip: loaded, at highway speed, towing what you'll tow.
+- Fill up again the same way. Divide the miles you drove by the gallons that went in.
+One tank can mislead. A headwind, a mountain pass or a pump that clicks off early will skew it, so repeat it over two or three tanks and use the average. If the generator feeds from the same tank, run the test on a stretch when it's off, or its fuel ends up in your MPG.
+Haven't taken the first trip yet? Ask people who own the same rig what they measure, then run the calculator with the lowest and the highest answer. Budget for the lowest.
+### Getting a closer number
+- Speed. An RV pushes a lot of air, and drag climbs fast with speed. Slowing down is the easiest way to stretch a tank.
+- Weight. Full water tanks, a car on a tow bar and a loaded garage all count. Measure your MPG the way you'll travel.
+- Generator. Look up gallons per hour in the generator's manual. It burns more the harder it works, so use the higher figure if the air conditioning will be on. If the generator feeds from the engine's tank, those gallons also come out of your driving range, and you'll reach each stop a little sooner than the calculator says.
+- A portable generator on a different fuel. Towing with a diesel truck and running a gas generator? Put the gas price in the generator fuel price box.
+- Reserve. A quarter tank is a common rule. Keep more where stations are far apart.
+- The stop count is a minimum. It assumes you leave full, fill up at every stop and find a station right where you need one. For stop-by points from a partly full tank, use the fuel stop calculator.
+Not every station fits an RV. The guide to planning fuel stops when towing covers how to pick stations you can get in and out of.
+### Let FuelPilot plan the stops
+This calculator gives you a budget and a stop count. It doesn't know where the stations are or what they charge. FuelPilot is a navigation app that does that part: with FuelPilot Pro, Fuel Autopilot plans every fuel stop for the trip from your tank size, your reserve and your real MPG, picks the cheapest station it finds on or near your route that you can reach, and re-checks as you drive. Towing mode adjusts your range for a trailer.
+For motorhomes, FuelPilot Big Rig plans routes for your RV's height, weight and length, and sends gas RVs to stations with confirmed RV lanes where it knows of them. Big Rig is on iPhone now and comes to Android in the next update.
+Prices in the app come from a data provider and can be out of date or wrong, so the price on the pump is the one you pay. Navigation is free. Pro is $7.99 a month or $49.99 a year, and Big Rig is $19.99 a month or $199.99 a year. Both start with a 7-day free trial. More about towing and RVs with FuelPilot.
+### Questions
+#### How much does it cost to fuel an RV for a trip?
+Divide the miles by your RV's MPG to get gallons, then multiply by the price per gallon. A 600-mile drive at 8 MPG is 75 gallons, which is $262.50 at $3.50 a gallon. Use the MPG you measure, not a figure for the class of RV.
+#### How do I find my RV's real MPG?
+Fill the tank, note the odometer, drive the way you normally travel, then fill up again. Divide the miles you drove by the gallons the second fill took. Repeat over two or three tanks and use the average.
+#### How many fuel stops will my RV trip need?
+Multiply tank size by MPG, take off your reserve, and divide the trip miles by the result. Round up and subtract one if you leave with a full tank. A 55-gallon tank at 8 MPG with a quarter kept in reserve covers 330 miles, so a 1,200-mile trip needs 3 stops.
+#### How do I add generator fuel to the trip cost?
+Multiply the hours you expect to run it by its gallons per hour from the manual, then by the fuel price. Twenty hours at 0.6 gallons an hour is 12 gallons. If the generator feeds from the engine's tank, that fuel also comes out of your range.
+#### Does it work for a truck pulling a travel trailer or fifth wheel?
+Yes. Enter the truck's tank size and the MPG you get with the trailer on. To see how much range the trailer costs you, use the towing range calculator. To compare a gas and a diesel tow vehicle, use the gas vs diesel towing cost calculator.
 
 ## Free calculator (https://fuelpilotapp.com/tools/towing-range-calculator/)
 

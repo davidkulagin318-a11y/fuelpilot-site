@@ -1,0 +1,8 @@
+{
+ "title": "Cargo van and Sprinter cost per mile calculator for expediters | FuelPilot",
+ "description": "Work out your cargo van or Sprinter cost per mile and the rate you need per loaded mile: fuel, deadhead, maintenance, payment, insurance, tolls and your pay.",
+ "kind": "calc",
+ "published": "2026-12-10",
+ "card": "Cost per mile for expediters, and the rate per loaded mile that covers deadhead, the van's bills and your own pay.",
+ "script": "assets/tools/cargo-van.js"
+}
