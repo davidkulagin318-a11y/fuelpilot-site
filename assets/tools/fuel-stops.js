@@ -108,7 +108,7 @@
     out('stops', String(n));
     label(n === 1 ? 'fuel stop needed' : 'fuel stops needed');
     out('full-range', miles(r.fullRange));
-    out('first-leg', n ? (r.firstLeg > 0 ? miles(Math.floor(r.firstLeg + 1e-9)) : 'Fill before you leave') : 'No stop needed');
+    out('first-leg', n ? (r.firstLeg >= 1 ? miles(Math.floor(r.firstLeg + 1e-9)) : 'Fill before you leave') : 'No stop needed');
     out('between', miles(Math.floor(r.between + 1e-9)));
     out('arrival', gal(r.endGal) + ' (' + pct(r.endPct) + ')');
     out('bought', gal(r.bought));
@@ -120,7 +120,7 @@
       var s = r.stops[i];
       var li = document.createElement('li');
       var where = document.createElement('strong');
-      var atStart = s.mile < 0.5;
+      var atStart = s.mile < 1;
       where.textContent = atStart ? 'Before you leave' : 'By mile ' + fmt(Math.floor(s.mile + 1e-9), 0);
       li.appendChild(where);
       li.appendChild(document.createTextNode(

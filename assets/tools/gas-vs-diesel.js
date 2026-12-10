@@ -22,7 +22,7 @@
       difference: Math.abs(saving) * miles,
       tieMpg: gasMpg * dieselPrice / gasPrice,                  // fuel only
       tieMpgWithDef: room > 0 ? dieselPrice / room : Infinity,  // fuel and DEF
-      payback: premium > 0 ? (saving > 0 ? premium / saving : Infinity) : null
+      payback: premium > 0 ? (saving > 1e-9 ? premium / saving : Infinity) : null
     };
   }
 
