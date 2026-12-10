@@ -33,12 +33,15 @@ Key facts:
 - [Gas vs diesel towing cost calculator](https://fuelpilotapp.com/tools/gas-vs-diesel-towing-cost-calculator/): fuel cost per mile for a gas and a diesel truck when towing, and the MPG the diesel needs to break even
 - [RV fuel cost calculator](https://fuelpilotapp.com/tools/rv-fuel-cost-calculator/): trip fuel cost, fuel stops and generator fuel for a motorhome or tow rig
 - [Cargo van cost per mile calculator](https://fuelpilotapp.com/tools/cargo-van-cost-per-mile-calculator/): cost per mile and break-even rate per loaded mile for cargo van and Sprinter expediters
+- [U-Haul gas calculator](https://fuelpilotapp.com/tools/u-haul-gas-calculator/): gallons, fuel cost, fill-ups and range per tank for a U-Haul truck, from U-Haul's own MPG and tank sizes
 - [Best gas apps for road trips](https://fuelpilotapp.com/blog/best-gas-apps-for-road-trips/): FuelPilot, GasBuddy, iExit, Upside, Kibi, Roadtrippers, Google Maps, Waze compared
 - [FuelPilot vs MileIQ vs Everlance](https://fuelpilotapp.com/blog/fuelpilot-vs-mileiq-vs-everlance/): mileage tracker apps for work compared
 - [IFTA mileage log apps](https://fuelpilotapp.com/blog/ifta-mileage-tracking-app/): who needs IFTA, due dates, and ways to track miles by state
 - [How to plan fuel stops when towing](https://fuelpilotapp.com/blog/how-to-plan-fuel-stops-when-towing/): towing MPG, range, reserve, picking stations, and the best apps for towing (FuelPilot, RV LIFE Trip Wizard, Trucker Path, iExit, GasBuddy, chain apps) compared
 - [Trucker Path alternatives for owner-operators](https://fuelpilotapp.com/blog/trucker-path-alternatives/): FuelPilot Big Rig, Hammer, CoPilot Truck, Mudflap, TruckMap, Sygic compared
 - [FuelPilot vs GasBuddy](https://fuelpilotapp.com/blog/fuelpilot-vs-gasbuddy/): price app vs fuel-planning navigation, and when to use both
+- [Does a U-Haul take diesel?](https://fuelpilotapp.com/blog/does-u-haul-take-diesel/): every U-Haul size takes unleaded gas; which Penske and Budget trucks are listed as diesel
+- [IFTA due dates for 2027](https://fuelpilotapp.com/ifta/due-dates-2027/): the 2027 quarterly due dates, the weekend and holiday rule, and who has to file
 
 ## Optional
 

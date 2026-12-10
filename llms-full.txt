@@ -33,12 +33,15 @@ Key facts:
 - [Gas vs diesel towing cost calculator](https://fuelpilotapp.com/tools/gas-vs-diesel-towing-cost-calculator/): fuel cost per mile for a gas and a diesel truck when towing, and the MPG the diesel needs to break even
 - [RV fuel cost calculator](https://fuelpilotapp.com/tools/rv-fuel-cost-calculator/): trip fuel cost, fuel stops and generator fuel for a motorhome or tow rig
 - [Cargo van cost per mile calculator](https://fuelpilotapp.com/tools/cargo-van-cost-per-mile-calculator/): cost per mile and break-even rate per loaded mile for cargo van and Sprinter expediters
+- [U-Haul gas calculator](https://fuelpilotapp.com/tools/u-haul-gas-calculator/): gallons, fuel cost, fill-ups and range per tank for a U-Haul truck, from U-Haul's own MPG and tank sizes
 - [Best gas apps for road trips](https://fuelpilotapp.com/blog/best-gas-apps-for-road-trips/): FuelPilot, GasBuddy, iExit, Upside, Kibi, Roadtrippers, Google Maps, Waze compared
 - [FuelPilot vs MileIQ vs Everlance](https://fuelpilotapp.com/blog/fuelpilot-vs-mileiq-vs-everlance/): mileage tracker apps for work compared
 - [IFTA mileage log apps](https://fuelpilotapp.com/blog/ifta-mileage-tracking-app/): who needs IFTA, due dates, and ways to track miles by state
 - [How to plan fuel stops when towing](https://fuelpilotapp.com/blog/how-to-plan-fuel-stops-when-towing/): towing MPG, range, reserve, picking stations, and the best apps for towing (FuelPilot, RV LIFE Trip Wizard, Trucker Path, iExit, GasBuddy, chain apps) compared
 - [Trucker Path alternatives for owner-operators](https://fuelpilotapp.com/blog/trucker-path-alternatives/): FuelPilot Big Rig, Hammer, CoPilot Truck, Mudflap, TruckMap, Sygic compared
 - [FuelPilot vs GasBuddy](https://fuelpilotapp.com/blog/fuelpilot-vs-gasbuddy/): price app vs fuel-planning navigation, and when to use both
+- [Does a U-Haul take diesel?](https://fuelpilotapp.com/blog/does-u-haul-take-diesel/): every U-Haul size takes unleaded gas; which Penske and Budget trucks are listed as diesel
+- [IFTA due dates for 2027](https://fuelpilotapp.com/ifta/due-dates-2027/): the 2027 quarterly due dates, the weekend and holiday rule, and who has to file
 
 ## Optional
 
@@ -332,6 +335,64 @@ In the app, open Settings › Profile › Delete account. This permanently delet
 Email us and include your phone model and iOS version.
 support@fuelpilotapp.com
 
+## Blog (https://fuelpilotapp.com/blog/does-u-haul-take-diesel/)
+
+### Does a U-Haul take diesel?
+December 10, 2026 · By David Kulagin, maker of FuelPilot
+No. Every U-Haul truck takes unleaded gas. U-Haul's truck sizes page says all of its trucks use unleaded fuel, and the page for each size lists the fuel type as unleaded. Diesel comes up with the other rental companies: Penske lists its 22 and 26 ft trucks as diesel, and Budget lists its 26 ft truck as diesel.
+### U-Haul: every size takes unleaded
+- U-Haul size | Fuel
+- Pickup truck | Unleaded gas
+- Cargo van | Unleaded gas
+- 10 ft truck | Unleaded gas
+- 15 ft truck | Unleaded gas
+- 20 ft truck | Unleaded gas
+- 26 ft truck | Unleaded gas
+- 29 ft truck | Unleaded gas
+Each size links to U-Haul's page for it. The pages say "unleaded" and give no octane grade, so go by the label at the fuel cap or ask at the counter when you pick the truck up.
+Tank sizes and U-Haul's MPG figures are in the U-Haul gas calculator, which works out the gallons and the cost for your trip.
+### Penske: the 22 and 26 ft trucks are listed as diesel
+Penske's moving truck page lists a fuel type for each size.
+- Penske size | Fuel
+- Cargo van | Regular gas
+- 12 ft truck | Regular gas
+- 16 ft truck | Regular gas
+- 22 ft truck | Diesel
+- 26 ft truck | Diesel
+Penske's own 26 ft truck page says diesel on "some models". Check the label on the truck you're handed before you pump.
+### Budget: the 26 ft truck is listed as diesel
+Budget lists the fuel type on the page for each truck.
+- Budget size | Fuel
+- Cargo van | Gasoline
+- 12 ft truck | Gasoline
+- 16 ft truck | Gasoline
+- 26 ft truck | Diesel
+Budget's rental terms list putting gasoline in a diesel truck, or diesel in a gasoline truck, as improper fueling, and make the renter responsible for the damage.
+### Before you pump
+- Read the label. Look at the fuel cap or fuel door before you pick up a nozzle. The truck in front of you is the one that counts, not a chart.
+- Wrong fuel in the tank? Don't start the engine. Call the rental company's roadside number.
+- Returning a U-Haul. U-Haul asks you to bring the truck back with the same amount of gas it had at pickup. The level is written on your contract.
+### Where FuelPilot fits
+FuelPilot is a navigation app that plans fuel stops. The free version gives you turn-by-turn directions and the cheapest gas it finds near you. Prices come from a data provider and can be out of date or wrong. Its free and Pro routes are planned for a car. They don't check bridge heights or weight limits, so follow the clearance signs in a moving truck.
+### Questions
+#### Does a 26 ft U-Haul take diesel?
+No. U-Haul lists the fuel type for its 26 ft truck as unleaded.
+#### What kind of gas does a U-Haul take?
+Unleaded gasoline. U-Haul's pages give no octane grade, so go by the label at the fuel cap.
+#### Does U-Haul rent any diesel trucks?
+U-Haul's truck sizes page says all of its trucks use unleaded fuel.
+#### Do Penske trucks take diesel?
+Penske lists its 22 and 26 ft trucks as diesel and its cargo van, 12 ft and 16 ft trucks as regular gas. Its 26 ft page says diesel on "some models", so check the label on the truck.
+#### Does a Budget truck take diesel?
+Budget lists its 26 ft truck as diesel. Its cargo van, 12 ft and 16 ft trucks are listed as gasoline.
+### Sources
+All checked December 10, 2026.
+- U-Haul, truck sizes, the page for each size linked in the table, and truck rental questions.
+- Penske, moving truck sizes and features and the 26 ft truck page.
+- Budget Truck Rental, the page for each truck linked in the table, and its rental terms and conditions (paragraphs 1.5 and 6).
+FuelPilot is not affiliated with U-Haul, Penske or Budget.
+David Kulagin is a diesel mechanic who hauls for work. He founded Ghost Systems LLC, which makes FuelPilot.
+
 ## Blog (https://fuelpilotapp.com/blog/best-gas-apps-for-road-trips/)
 
 ### The best gas apps for road trips, and what each one is for
@@ -444,6 +505,7 @@ Returns are filed quarterly with your base state, by the last day of the month a
 - April to June: July 31
 - July to September: October 31
 - October to December: January 31
+The 2027 dates, moved for weekends, are in IFTA due dates for 2027.
 ### What your records need
 For each quarter you report total miles and the miles in each state, and the fuel you bought in each state. IFTA licensees have to keep records that back up every return, and you can be audited. In practice that means trip records showing where you drove and your fuel receipts. Ask your base state what it accepts as the source of your miles before you rely on an app alone.
 ### Your options
@@ -908,3 +970,53 @@ Divide the price per gallon by your MPG. At $4.00 a gallon and 22 MPG, fuel cost
 Yes. The math is the same for any fuel. Pick Diesel to start from the national average diesel price, then change it to the price you expect to pay.
 #### Does it work in Canada?
 The calculator uses miles and US gallons. For litres and kilometres, convert first: 1 US gallon is 3.785 litres and 1 mile is 1.609 km.
+
+## Free calculator (https://fuelpilotapp.com/tools/u-haul-gas-calculator/)
+
+### U-Haul gas calculator
+Pick the truck, enter the miles you'll drive and what gas costs. You get the gallons, the fuel cost, the range on a full tank and the number of fill-ups. The MPG and tank size for each truck are U-Haul's own figures, checked December 10, 2026. U-Haul calls its MPG numbers estimates for ideal driving, so a loaded truck can use more gas than this shows.
+### U-Haul's numbers for each truck
+MPG and tank size are from U-Haul's page for each truck and its truck sizes page, checked December 10, 2026. Each truck name links to U-Haul's page. The range column is arithmetic: tank size × MPG. It matches the miles per tank U-Haul lists for every truck except the 29 ft. For that one U-Haul lists up to 500 miles.
+- Truck | U-Haul's MPG (up to) and gas tank | Range per tank
+- 10 ft truck | 12 MPG, 31 gallons | 372 miles
+- 15 ft truck | 10 MPG, 40 gallons | 400 miles
+- 20 ft truck | 10 MPG, 40 gallons | 400 miles
+- 26 ft truck | 8 to 10 MPG, 60 gallons | 480 to 600 miles
+- 29 ft truck | 8 to 10 MPG, 60 gallons | 480 to 600 miles. U-Haul lists up to 500.
+- Cargo van | 18 MPG, 25 gallons | 450 miles
+U-Haul labels these MPG figures "up to" and says they are estimates for ideal driving. It lists a load, road grades, weather and speed as things that change the number.
+U-Haul's pickup is not in the list. U-Haul's own pages give two different tank sizes for it. For the pickup, use the trip fuel cost calculator with your own numbers.
+### How it's worked out
+- Gallons = miles ÷ MPG
+- Fuel cost = gallons × price per gallon
+- Cost per mile = price per gallon ÷ MPG
+- Range per tank = tank size × MPG
+- Fill-ups = gallons ÷ tank size, rounded up
+Example: a 15 ft truck on a 500-mile move. 500 miles ÷ 10 MPG is 50 gallons. At $3.50 a gallon that's $175, or 35¢ a mile. The 40-gallon tank covers 400 miles at 10 MPG. 50 gallons is more than one tank, so that's 2 fill-ups: one on the road and one before you hand the truck back.
+### Getting a closer number
+- Lower the MPG. U-Haul's figure is for ideal driving. A full truck, hills, wind and highway speed all cost fuel. Try the MPG box one or two lower and budget for that.
+- The fill-up count is a minimum. It assumes the truck starts full and you use each tank up. You won't run it dry, so you may stop once more.
+- Check the gauge at pickup. U-Haul asks you to return the truck with the same amount of gas it had when you picked it up. The level is written on your contract. A photo of the gauge before you leave the lot helps.
+- Don't plan on the full range. Range per tank is full to empty. Fill up well before that, and sooner where stations are far apart.
+- Towing a car behind it. A trailer or tow dolly adds weight and drag, so lower the MPG box again.
+Every truck in the list takes unleaded gas, not diesel. The details are in does a U-Haul take diesel?
+### Let FuelPilot plan the stops
+This calculator gives you a budget. It doesn't know where the stations are or what they charge. FuelPilot is a navigation app that plans fuel stops. Navigation and the cheapest gas near you are free. With Pro, Fuel Autopilot plans every stop for the trip from your tank size, your reserve and your MPG, and picks the cheapest station it finds on or near your route that you can reach. New users get one free Autopilot drive.
+Two limits. Prices in the app come from a data provider and can be out of date or wrong. And FuelPilot's free and Pro routes are planned for a car. They don't check bridge heights or weight limits, so follow the clearance signs in a moving truck.
+### Questions
+#### How many miles per gallon does a U-Haul truck get?
+U-Haul lists up to 12 MPG for the 10 ft truck, 10 for the 15 and 20 ft trucks, 8 to 10 for the 26 and 29 ft trucks and 18 for the cargo van. U-Haul says these are estimates for ideal driving. A loaded truck can get less.
+#### How big is the gas tank on a 26 ft U-Haul?
+60 gallons, according to U-Haul. At 8 to 10 MPG that's 480 to 600 miles from full to empty.
+#### How much does it cost to fill up a U-Haul?
+Multiply the tank size by the price per gallon. At $3.50 a gallon, an empty 31-gallon tank on the 10 ft truck takes $108.50, the 40-gallon tank on the 15 or 20 ft truck takes $140, and the 60-gallon tank on the 26 ft truck takes $210.
+#### Do I have to refill a U-Haul before I return it?
+U-Haul asks you to return the truck with the same amount of gas it had when you picked it up. The level at pickup is written on your contract.
+#### Does a U-Haul take diesel?
+No. U-Haul says all of its trucks use unleaded fuel. See does a U-Haul take diesel? for each size.
+### Sources
+All checked December 10, 2026.
+- U-Haul, truck sizes: MPG and tank size for every truck, and the fuel type.
+- U-Haul truck pages: 10 ft, 15 ft, 20 ft, 26 ft, 29 ft, cargo van.
+- U-Haul, truck rental questions: returning the truck with the same amount of gas.
+FuelPilot is not affiliated with U-Haul.

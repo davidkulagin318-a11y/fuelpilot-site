@@ -1,0 +1,105 @@
+<p class="crumbs"><a href="/tools/">Free tools</a></p>
+<h1>U-Haul gas calculator</h1>
+<p class="summary">Pick the truck, enter the miles you'll drive and what gas costs. You get the gallons, the fuel cost, the range on a full tank and the number of fill-ups. The MPG and tank size for each truck are U-Haul's own figures, checked December 10, 2026. U-Haul calls its MPG numbers estimates for ideal driving, so a loaded truck can use more gas than this shows.</p>
+
+<form class="calc" data-calc="uhaulgas" novalidate>
+  <div class="calc-grid">
+    <label>Truck
+      <select name="truck">
+        <option value="10ft" data-mpg="12" data-tank="31">10 ft truck</option>
+        <option value="15ft" data-mpg="10" data-tank="40" selected>15 ft truck</option>
+        <option value="20ft" data-mpg="10" data-tank="40">20 ft truck</option>
+        <option value="26ft" data-mpg="8" data-mpg-high="10" data-tank="60">26 ft truck</option>
+        <option value="29ft" data-mpg="8" data-mpg-high="10" data-tank="60" data-range-max="500">29 ft truck</option>
+        <option value="van" data-mpg="18" data-tank="25">Cargo van</option>
+      </select>
+    </label>
+    <label>Miles you'll drive <span class="unit">the whole rental</span><input name="miles" type="number" inputmode="decimal" min="0" step="any" value="500" required></label>
+    <label>Gas price <span class="unit">$ per gallon</span><input name="price" type="number" inputmode="decimal" min="0" step="any" value="{gas_price}" required></label>
+    <label>MPG <span class="unit">U-Haul's figure; lower it if you like</span><input name="mpg" type="number" inputmode="decimal" min="0" step="any" value="10" required></label>
+  </div>
+  <div class="calc-out" aria-live="polite">
+    <p class="calc-big"><span data-out="cost">—</span> <span class="calc-big-label">for gas</span></p>
+    <dl>
+      <div><dt>Gallons</dt><dd data-out="gallons">—</dd></div>
+      <div><dt>Cost per mile</dt><dd data-out="per-mile">—</dd></div>
+      <div><dt>Tank size <span class="unit">U-Haul's figure</span></dt><dd data-out="tank">—</dd></div>
+      <div><dt>Range per tank <span class="unit">full to empty</span></dt><dd data-out="range">—</dd></div>
+      <div><dt>Fill-ups <span class="unit">at least, counting the one before you return it</span></dt><dd data-out="fillups">—</dd></div>
+    </dl>
+    <p class="calc-error" data-out="error" hidden></p>
+  </div>
+  <p class="note" data-truck-note>The MPG box starts at U-Haul's figure for the truck you pick. For the 26 and 29 ft trucks U-Haul gives 8 to 10 MPG, and the box starts at 8.</p>
+  <p class="note">The starting gas price is the US average for regular from the EIA: ${gas_price} ({gas_date}). Change it to what you'll pay. Nothing you enter leaves your browser.</p>
+  <noscript><p class="note">This calculator needs JavaScript. The math and U-Haul's numbers are below.</p></noscript>
+</form>
+
+<h2>U-Haul's numbers for each truck</h2>
+<p>MPG and tank size are from U-Haul's page for each truck and its <a href="https://www.uhaul.com/Truck-Rentals/Moving-Truck-Sizes/" rel="noopener noreferrer">truck sizes page</a>, checked December 10, 2026. Each truck name links to U-Haul's page. The range column is arithmetic: tank size × MPG. It matches the miles per tank U-Haul lists for every truck except the 29 ft. For that one U-Haul lists up to 500 miles.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">Truck</th><th scope="col">U-Haul's MPG (up to) and gas tank</th><th scope="col">Range per tank</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><a href="https://www.uhaul.com/Truck-Rentals/10ft-Moving-Truck/" rel="noopener noreferrer">10 ft truck</a></th><td>12 MPG, 31 gallons</td><td>372 miles</td></tr>
+    <tr><th scope="row"><a href="https://www.uhaul.com/Truck-Rentals/15ft-Moving-Truck/" rel="noopener noreferrer">15 ft truck</a></th><td>10 MPG, 40 gallons</td><td>400 miles</td></tr>
+    <tr><th scope="row"><a href="https://www.uhaul.com/Truck-Rentals/20ft-Moving-Truck/" rel="noopener noreferrer">20 ft truck</a></th><td>10 MPG, 40 gallons</td><td>400 miles</td></tr>
+    <tr><th scope="row"><a href="https://www.uhaul.com/Truck-Rentals/26ft-Moving-Truck/" rel="noopener noreferrer">26 ft truck</a></th><td>8 to 10 MPG, 60 gallons</td><td>480 to 600 miles</td></tr>
+    <tr><th scope="row"><a href="https://www.uhaul.com/Truck-Rentals/29ft-Moving-Truck/" rel="noopener noreferrer">29 ft truck</a></th><td>8 to 10 MPG, 60 gallons</td><td>480 to 600 miles. U-Haul lists up to 500.</td></tr>
+    <tr><th scope="row"><a href="https://www.uhaul.com/Truck-Rentals/Cargo-Van/" rel="noopener noreferrer">Cargo van</a></th><td>18 MPG, 25 gallons</td><td>450 miles</td></tr>
+  </tbody>
+</table>
+</div>
+<p>U-Haul labels these MPG figures "up to" and says they are estimates for ideal driving. It lists a load, road grades, weather and speed as things that change the number.</p>
+<p>U-Haul's pickup is not in the list. U-Haul's own pages give two different tank sizes for it. For the pickup, use the <a href="/tools/trip-fuel-cost-calculator/">trip fuel cost calculator</a> with your own numbers.</p>
+
+<h2>How it's worked out</h2>
+<ul>
+  <li><strong>Gallons</strong> = miles ÷ MPG</li>
+  <li><strong>Fuel cost</strong> = gallons × price per gallon</li>
+  <li><strong>Cost per mile</strong> = price per gallon ÷ MPG</li>
+  <li><strong>Range per tank</strong> = tank size × MPG</li>
+  <li><strong>Fill-ups</strong> = gallons ÷ tank size, rounded up</li>
+</ul>
+<p>Example: a 15 ft truck on a 500-mile move. 500 miles ÷ 10 MPG is 50 gallons. At $3.50 a gallon that's $175, or 35¢ a mile. The 40-gallon tank covers 400 miles at 10 MPG. 50 gallons is more than one tank, so that's 2 fill-ups: one on the road and one before you hand the truck back.</p>
+
+<h2>Getting a closer number</h2>
+<ul>
+  <li><strong>Lower the MPG.</strong> U-Haul's figure is for ideal driving. A full truck, hills, wind and highway speed all cost fuel. Try the MPG box one or two lower and budget for that.</li>
+  <li><strong>The fill-up count is a minimum.</strong> It assumes the truck starts full and you use each tank up. You won't run it dry, so you may stop once more.</li>
+  <li><strong>Check the gauge at pickup.</strong> U-Haul asks you to return the truck with the same amount of gas it had when you picked it up. The level is written on your contract. A photo of the gauge before you leave the lot helps.</li>
+  <li><strong>Don't plan on the full range.</strong> Range per tank is full to empty. Fill up well before that, and sooner where stations are far apart.</li>
+  <li><strong>Towing a car behind it.</strong> A trailer or tow dolly adds weight and drag, so lower the MPG box again.</li>
+</ul>
+<p>Every truck in the list takes unleaded gas, not diesel. The details are in <a href="/blog/does-u-haul-take-diesel/">does a U-Haul take diesel?</a></p>
+
+<h2>Let FuelPilot plan the stops</h2>
+<p>This calculator gives you a budget. It doesn't know where the stations are or what they charge. FuelPilot is a navigation app that plans fuel stops. Navigation and the cheapest gas near you are free. With Pro, Fuel Autopilot plans every stop for the trip from your tank size, your reserve and your MPG, and picks the cheapest station it finds on or near your route that you can reach. New users get one free Autopilot drive.</p>
+<p>Two limits. Prices in the app come from a data provider and can be out of date or wrong. And FuelPilot's free and Pro routes are planned for a car. They don't check bridge heights or weight limits, so follow the clearance signs in a moving truck.</p>
+<p class="cta-row"><a class="store-link" href="https://apps.apple.com/app/id6823442691" rel="noopener noreferrer">Download on the App Store</a> <a class="store-link" href="https://play.google.com/store/apps/details?id=com.ghostsystems.fuelpilot" rel="noopener noreferrer">Get it on Google Play</a></p>
+
+<h2>Questions</h2>
+<!-- faq -->
+<h3>How many miles per gallon does a U-Haul truck get?</h3>
+<p>U-Haul lists up to 12 MPG for the 10 ft truck, 10 for the 15 and 20 ft trucks, 8 to 10 for the 26 and 29 ft trucks and 18 for the cargo van. U-Haul says these are estimates for ideal driving. A loaded truck can get less.</p>
+
+<h3>How big is the gas tank on a 26 ft U-Haul?</h3>
+<p>60 gallons, according to U-Haul. At 8 to 10 MPG that's 480 to 600 miles from full to empty.</p>
+
+<h3>How much does it cost to fill up a U-Haul?</h3>
+<p>Multiply the tank size by the price per gallon. At $3.50 a gallon, an empty 31-gallon tank on the 10 ft truck takes $108.50, the 40-gallon tank on the 15 or 20 ft truck takes $140, and the 60-gallon tank on the 26 ft truck takes $210.</p>
+
+<h3>Do I have to refill a U-Haul before I return it?</h3>
+<p>U-Haul asks you to return the truck with the same amount of gas it had when you picked it up. The level at pickup is written on your contract.</p>
+
+<h3>Does a U-Haul take diesel?</h3>
+<p>No. U-Haul says all of its trucks use unleaded fuel. See <a href="/blog/does-u-haul-take-diesel/">does a U-Haul take diesel?</a> for each size.</p>
+<!-- /faq -->
+
+<h2>Sources</h2>
+<p>All checked December 10, 2026.</p>
+<ul>
+  <li>U-Haul, <a href="https://www.uhaul.com/Truck-Rentals/Moving-Truck-Sizes/" rel="noopener noreferrer">truck sizes</a>: MPG and tank size for every truck, and the fuel type.</li>
+  <li>U-Haul truck pages: <a href="https://www.uhaul.com/Truck-Rentals/10ft-Moving-Truck/" rel="noopener noreferrer">10 ft</a>, <a href="https://www.uhaul.com/Truck-Rentals/15ft-Moving-Truck/" rel="noopener noreferrer">15 ft</a>, <a href="https://www.uhaul.com/Truck-Rentals/20ft-Moving-Truck/" rel="noopener noreferrer">20 ft</a>, <a href="https://www.uhaul.com/Truck-Rentals/26ft-Moving-Truck/" rel="noopener noreferrer">26 ft</a>, <a href="https://www.uhaul.com/Truck-Rentals/29ft-Moving-Truck/" rel="noopener noreferrer">29 ft</a>, <a href="https://www.uhaul.com/Truck-Rentals/Cargo-Van/" rel="noopener noreferrer">cargo van</a>.</li>
+  <li>U-Haul, <a href="https://www.uhaul.com/FrequentlyAskedQuestions/Truck-Rentals/" rel="noopener noreferrer">truck rental questions</a>: returning the truck with the same amount of gas.</li>
+</ul>
+<p class="note">FuelPilot is not affiliated with U-Haul.</p>

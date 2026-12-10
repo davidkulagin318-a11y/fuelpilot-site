@@ -28,12 +28,12 @@ Each item is a body file in `_build/pages/`, an entry in `SITE`, a build, and on
 
 | Week of | URL | Page title |
 |---|---|---|
-| Dec 14 | `/tools/u-haul-gas-calculator/` | U-Haul gas cost calculator: 10, 15, 20 and 26 ft trucks |
-| | `/blog/irs-mileage-rate-2027/` | IRS mileage rate 2027: the rate, a calculator and what fuel alone costs |
+| Dec 14 | `/tools/u-haul-gas-calculator/` | U-Haul gas cost calculator: 10, 15, 20 and 26 ft trucks (DONE 2026-12-10) |
+| | `/blog/irs-mileage-rate-2027/` | IRS mileage rate 2027: the rate, a calculator and what fuel alone costs (waiting: the IRS had not announced the 2027 rate on 2026-12-10) |
 | | `/rv-friendly-gas-stations/` | Gas stations with RV lanes: the hand-checked list by state and interstate |
 | Dec 21 | `/rv-friendly-gas-stations/i-75/` | RV-friendly gas stations on I-75, Michigan to Florida |
 | | `/rv-friendly-gas-stations/i-95/` | RV-friendly gas stations on I-95, Maine to Florida |
-| | `/ifta/due-dates-2027/` | IFTA due dates 2027: the Q4 return is due February 1 |
+| | `/ifta/due-dates-2027/` | IFTA due dates 2027: the Q4 return is due February 1 (DONE 2026-12-10) |
 | Dec 28 | `/ifta/rates/2027-q1/` | IFTA fuel tax rates, 1st quarter 2027: every state and what changed |
 | | `/data/fuel-tax-changes-january-2027/` | Fuel taxes that changed on January 1, 2027, state by state |
 | | `/range/ram-2500/` | Ram 2500 fuel tank size and towing range, 2017 to 2027 |
@@ -44,7 +44,7 @@ Each item is a body file in `_build/pages/`, an entry in `SITE`, a build, and on
 | | `/moving-trucks/u-haul-26-ft/` | 26 ft U-Haul: MPG, gas tank size, range and fill-up cost |
 | | `/tools/rv-fuel-cost-calculator/` | RV fuel cost calculator: Class A, B, C and towables |
 | Jan 18 | `/range/chevy-silverado-2500hd/` | Silverado and Sierra 2500HD fuel tank size and towing range |
-| | `/blog/does-u-haul-take-diesel/` | Does a U-Haul take diesel or regular gas? Every size, plus Penske and Budget |
+| | `/blog/does-u-haul-take-diesel/` | Does a U-Haul take diesel or regular gas? Every size, plus Penske and Budget (DONE 2026-12-10) |
 | | `/blog/best-apps-for-hot-shot-trucking/` | The best apps for hot shot trucking in 2027 |
 | Jan 25 | `/ifta/trip-sheet/` | Free IFTA mileage and fuel trip sheet: Excel, Google Sheets, PDF |
 | | `/blog/diesel-discount-apps-and-cards/` | Mudflap vs Open Roads vs Upside vs GasBuddy: diesel discounts for pickups and RVs |

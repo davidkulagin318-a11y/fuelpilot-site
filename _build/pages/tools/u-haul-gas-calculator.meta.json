@@ -1,0 +1,8 @@
+{
+ "title": "U-Haul gas cost calculator: 10, 15, 20 and 26 ft trucks | FuelPilot",
+ "description": "Pick a U-Haul truck, enter your miles and the gas price, and get gallons, fuel cost, fill-ups and range per tank from U-Haul's own MPG and tank sizes.",
+ "kind": "calc",
+ "published": "2026-12-10",
+ "card": "Gallons, fuel cost, fill-ups and range per tank for a U-Haul truck, from U-Haul's own MPG and tank sizes.",
+ "script": "assets/tools/u-haul-gas.js"
+}
