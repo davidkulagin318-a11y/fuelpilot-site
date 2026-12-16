@@ -58,7 +58,7 @@ Each item is a body file in `_build/pages/`, an entry in `SITE`, a build, and on
 | Feb 15 | `/tools/cargo-van-cost-per-mile-calculator/` | Cargo van and Sprinter cost per mile calculator |
 | | `/range/ford-f-150/` | Ford F-150 fuel tank size, towing MPG and towing range by engine |
 | | `/weigh-stations/florida/`, `/california/`, `/georgia/`, `/texas/` | Weigh station rules in [State]: RVs, U-Hauls and hot shots |
-| Feb 22 | `/fuel-stop-planner/` | Fuel stop planner: gas and diesel stops planned for the whole trip |
+| Feb 22 | `/fuel-stop-planner/` | Fuel stop planner: gas and diesel stops planned for the whole trip (DONE 2026-12-16) |
 | | `/moving-trucks/` plus `/u-haul-20-ft/`, `/u-haul-15-ft/` | Moving truck gas mileage: U-Haul vs Penske vs Budget (hub); [size] U-Haul: MPG, tank size and range |
 | | `/blog/is-trucker-path-worth-it/` | Is Trucker Path worth it? What each plan costs in 2027 |
 | Mar 1 | `/interstates/i-80/` | I-80 fuel guide: truck stops, fuel tax by state and long gaps |

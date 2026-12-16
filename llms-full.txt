@@ -42,6 +42,7 @@ Key facts:
 - [FuelPilot vs GasBuddy](https://fuelpilotapp.com/blog/fuelpilot-vs-gasbuddy/): price app vs fuel-planning navigation, and when to use both
 - [Does a U-Haul take diesel?](https://fuelpilotapp.com/blog/does-u-haul-take-diesel/): every U-Haul size takes unleaded gas; which Penske and Budget trucks are listed as diesel
 - [IFTA due dates for 2027](https://fuelpilotapp.com/ifta/due-dates-2027/): the 2027 quarterly due dates, the weekend and holiday rule, and who has to file
+- [Fuel stop planner](https://fuelpilotapp.com/fuel-stop-planner/): how FuelPilot plans every fuel stop for a trip from tank size, MPG and reserve, for road trips, RVs and diesel trucks, and what is free or Pro
 
 ## Optional
 
